@@ -1,0 +1,18 @@
+{
+ "written": "2026-12-29, before the first count of the comparison",
+ "claims_settings_sha256": "53fbaa769b9d96e68cb8ecd9d35a9c7818cc16f18bb64badd3a849d536690c68",
+ "conventions": {
+  "model_weights": "equal weights on the models compared",
+  "epsilon_0": [0.0, 0.1, 0.5],
+  "background_Q0": "independent uniform letters (or digits, or Trifid signs)",
+  "delta_name_frequency_percent": 0.0005,
+  "homophones_K": {"reference": "uniform on 1..n", "variant": "uniform on 1..5"},
+  "wide_name_formats": "equal weight on the four formats; names are counted as (first, middle, last) readings, not distinct strings",
+  "phrase_score": "sum of log10 word frequencies divided by the number of letters; add-half smoothing",
+  "wide_coordinates": "equal halves; 2 integer digits for latitude, 2 (geomagnetic) or 3 (geographic) for longitude",
+  "wide_unresolved_digit": "any digit",
+  "triangles": "one replacement per symbol type",
+  "shuffle_rate": "extension of the definitions: share of random reorderings of the cipher in which the method finds at least one listed plaintext"
+ },
+ "seed": 20261229
+}

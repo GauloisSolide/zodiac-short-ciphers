@@ -1,0 +1,25 @@
+{
+ "alphabet": "26 letters, no digit symbols",
+ "length": 32,
+ "numbers": {
+  "narrow": {"angle_radians": "integers 0 to 6 (angle below 2 pi)", "length_inches": "integers 0 to 12 (12-hour dial)"},
+  "wide": {"angle_radians": "integers 0 to 12", "length_inches": "integers 0 to 24 (24-hour dial)", "fractions": ["", "ANDAHALF", "ANDAQUARTER", "ANDTHREEQUARTERS", "POINTFIVE"]}
+ },
+ "units": {"angle": ["RADIAN", "RADIANS"], "length": ["INCH", "INCHES"]},
+ "narrow_templates": {
+  "baber": ["ESTIMATE {A} RADIAN AND {L} INCHES", "ESTIMATE {A} RADIANS AND {L} INCHES"],
+  "foxon": ["{L} INCHES ALONG THE {A} RADIANS", "{A} RADIANS AND {L} INCHES ALONG"]
+ },
+ "wide_grammar": {
+  "orders": ["lead A angle_unit link L length_unit tail", "lead L length_unit link A angle_unit tail"],
+  "lead": {"attested": ["", "ESTIMATE"], "added": ["GO", "SET", "USE", "TAKE", "FIND", "MARK", "MEASURE"]},
+  "link": {"attested": ["AND", "ALONG", "ALONGTHE"], "added": ["", "BY", "THEN", "AT"]},
+  "tail": {"attested": ["", "ALONG", "ALONGTHERADIAN", "ALONGTHERADIANS"], "added": ["ONMAP", "ONTHEMAP", "FROMDIABLO", "FROMMTDIABLO", "FROMMOUNTDIABLO"]}
+ },
+ "attested_in": {
+  "ESTIMATE ... RADIANS AND ... INCHES": "A. Gray, in R. Grinell, 2020-06-07, https://www.zodiacciphers.com/zodiac-news/the-answer-to-the-mount-diablo-code",
+  "ESTIMATE ... RADIAN AND ... INCHES": "Killer in the Code, transcript of chapter 3, p. 9",
+  "INCHES ALONG THE ... RADIANS; RADIANS AND ... INCHES ALONG": "Foxon, ePrint 2023/982, section 4.3, p. 8",
+  "INCHES ALONG THE RADIANS": "Zodiac letter of 1970-07-26 and Grinell 2018, both as quoted by Foxon, p. 2"
+ }
+}

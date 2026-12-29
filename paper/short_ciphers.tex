@@ -1,0 +1,271 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.6cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,array}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+
+% Every number below comes from numbers.tex, written by code/paper_numbers.py.
+\input{numbers}
+
+% \claim{...} prints nothing. It names the lines of claims.md that a passage rests on;
+% code/paper_check.py stops if one of them is not marked as verified there.
+\newcommand{\claim}[1]{\ignorespaces}
+
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.85}
+
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+\newcommand{\Adm}{N_{\mathrm{adm}}}
+\newcommand{\Reach}{\mathcal{D}}
+\newcommand{\Plain}{\mathcal{X}}
+\newcommand{\pt}[1]{\texttt{#1}}
+
+\setlength{\bibsep}{2pt plus 1pt}
+\title{What do published solutions of the Zodiac's short ciphers prove?\\ A common accounting of their freedoms}
+\author{Raphaël Djedai\\ {\small Independent researcher}}
+\date{Working draft, 29 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+Two short ciphers attributed to the Zodiac, Z13 and Z32, remain unsolved, and several solutions have been published. That a short cipher admits many plaintexts is well known. We ask a narrower question: how much does each published solution prove, once every choice open to its author is counted? We write the methods of Ziraoui, Baber and Foxon as explicit sets of options, and measure them in one unit, the number of texts that a method can draw from the cipher. Each method is counted twice, as published and with the choices that its text leaves open, and we keep a conclusion only if it holds both times. Three conclusions survive. Baber's method on Z13 admits \BaberAdmNarrow\ first name and surname pairs, so the cipher does not single out the published one. Foxon's method on Z32, which its author does not present as a solution, accepts at least \FoxonRandomNarrow\ of random texts. Ziraoui's phrase for Z32 has at least \ZiraouiRivals\ rivals that score as well on word frequency. One comparison survives as well: of the three methods applied to Z32, Foxon's constrains a plaintext the least. On Z13, no such ranking holds. For a single candidate name, the methods of Ziraoui and Baber are equally free to within one bit, and their order reverses between the two settings. The chance rates of Ziraoui's two solutions also change from one setting to the other, and we draw no conclusion from them.
+\end{abstract}
+
+\section{Introduction}
+
+Four ciphers were mailed by the person who signed as the Zodiac. Two have been read \citep{oranchak2024}. The longer of the unsolved ones, Z32, has \ThirtytwoLength\ symbols, and Z13 has \ThirteenLength. \claim{I2} The solution of Z340 in 2020 showed that this cipher combines homophonic substitution with a transposition, \claim{I8} and it was followed by new proposals for the two short ciphers, some of which borrow its key or its transposition.
+
+It is not new that such proposals prove little by themselves. \citet[Section~16]{shannon1949} already called a solution highly suspicious when the text is of the same order as the unicity distance of the system, or shorter. The same paper observes that about fifteen letters of simple substitution generally leave quite a number of possible texts \citep[Section~11]{shannon1949}, and it treats a cipher of unknown type as one system in which the choice of the type is part of the key \citep[Sections~2 and~6]{shannon1949}. \citet{shapiro2026} asks that the key space include every arbitrary choice made on the way to the plaintext. For Z340, \citet{vzgathen2022} did this one component of the key at a time, and found the cipher long enough \citep[see also][]{vzgathen2023}. For Z13 and Z32, \citet[Section~2]{raddum2010} judged both ciphers too short to be solved, since several plausible plaintexts probably fit the first and a large number fit the second. \citet{oranchak2024} write that both fall short of the unicity distance, that complications like those of Z340 would greatly enlarge the space of possibilities, and that extraordinary evidence is needed to confirm a solution. \claim{H1a}
+
+An opposite view exists. \citet{anderson1989} argues, according to the abstract of the article, that very short simple substitution ciphers have few possible interpretations, and that ciphers below the unicity distance can often be solved when the topic or the style of the plaintext is known. \claim{I14} \citet[Section~4]{lin2024} takes the passages of six novels as the complete list of plaintexts, and counts those that share a repetition pattern. This is the count that we use below, in its simplest case. At eighteen letters nearly every passage is the only one with its pattern, while the classical formula asks for about twenty-eight letters. \claim{I15} This supports counting in an explicit list, and not relying on the unicity distance alone. But both results concern simple substitution. They do not carry over to Z32, which needs homophones, nor to a method that allows transpositions or errors. \claim{I15}
+
+The proposals themselves have also been examined. \citet{foxon2023} compares six proposals for Z32, including Foxon's own and Ziraoui's, on a list of yes-or-no criteria. \citet{oranchak2013} counted names and phrases that fit Z13 in direct reading. The repository of \citet{winchxyz2026}, which is not peer reviewed, audits dozens of proposals. It covers the three studied here and measures how often English text fits under Foxon's order.
+
+What we did not find, in the sources we consulted, is a count of the freedoms of each proposal in a common unit. \claim{H1c} This note provides one for three authors and five solutions or proposals: Ziraoui on Z13 and Z32 \citep{ziraoui2021}, Baber on Z13 and Z32 \citep{notebook2025,connelly2026}, and Foxon on Z32 \citep{foxon2023}. Our search did not cover YouTube or Reddit. For \emph{Cryptologia} it was limited to titles, abstracts and free copies, because we had no access to the articles behind the paywall. A count of this kind may therefore exist there without our knowing.
+
+The note concerns the evidence contained in the ciphers and nothing else. It says nothing about the identity or guilt of anyone. A plaintext that names a person is treated as a string of letters.
+
+\section{The two ciphers}\label{sec:ciphers}
+
+We read both ciphers from images of the letters postmarked 20 April 1970 and 26 June 1970, and used no transcription made by a claimant. Section~\ref{sec:limits} describes the procedure and its limits.
+
+Z13 has \ThirteenLength\ symbols, \ThirteenSymbols\ of them distinct. \claim{I1,I2} Numbering the symbols by order of first appearance, it reads
+\[
+\ThirteenPattern .
+\]
+It has \ThirteenClasses\ repeated symbols, which impose \ThirteenConstraints\ independent equalities. \claim{D2} One of these repeated symbols is uncertain in the images. Positions \CirclePositions\ hold a circle with an inner figure that no available reproduction resolves well. We take the three circles to be the same symbol. If one of them differs, Z13 has \ThirteenSymbolsOneOff\ distinct symbols, and if all three differ it has \ThirteenSymbolsAllOff. \claim{I1,I2} Every result that depends on this reading says so.
+
+Z32 has \ThirtytwoLength\ symbols on lines of \ThirtytwoLineOne\ and \ThirtytwoLineTwo. \claim{I2,I5} Of these, \ThirtytwoSymbols\ are distinct, and the only repetitions are the \ThirtytwoPairCount\ pairs of positions $\ThirtytwoPairs$. With more than $26$ symbols, some letters must have several symbols, whatever the solution. \claim{D5}
+
+\section{Definitions}\label{sec:definitions}
+
+\subsection{Plaintexts and methods}
+
+Let $c=(c_1,\dots,c_n)$ be the cipher, with $s$ distinct symbols. A \emph{list} $\Plain$ is a finite collection of plaintexts, fixed before one looks at which of them fit, and $P$ is a prior probability on its entries. When a list is built from parts of names, an entry is a pair (first name, surname) or, more generally, a reading that says which part is which. Two entries may then spell the same string.
+
+\begin{definition}[Free key]\label{def:free}
+Let $h\in\{0,1\}$, let $\mathcal T$ be an explicit set of permutations of the $n$ positions, and let $e\ge 0$. Under the method $C(h,\mathcal T,e)$, a text $x$ of length $n$ can be drawn from $c$ if there are a permutation $\tau\in\mathcal T$ and a map $\varphi$ from symbols to letters, injective if $h=0$, such that $x$ differs from
+\[
+\varphi(c_{\tau(1)})\,\varphi(c_{\tau(2)})\cdots\varphi(c_{\tau(n)})
+\]
+in at most $e$ positions.
+\end{definition}
+\claim{D7}
+\noindent
+Thus $h=1$ allows homophones, $\mathcal T$ lists the reading orders and $e$ is the number of errors forgiven. Direct reading with homophones and no error is the case $A_1=C(1,\{\mathrm{id}\},0)$.
+
+A claimant who reuses a known key does not fit this scheme, since the letters are no longer free.
+
+\begin{definition}[Fixed key]\label{def:fixed}
+Let $k$ be a key published before the claim, or one of a few such keys, and $\Omega$ a finite and explicit set of options. Each $\omega\in\Omega$ settles every step of the method and sends $c$ to a text $f_\omega(c)$, or to $\bot$ when a condition set by the author fails. The texts that can be drawn from $c$ are the $f_\omega(c)$ other than $\bot$.
+\end{definition}
+\claim{D9}
+
+In both cases we write $\Reach(c)$ for the set of texts that the method can draw from $c$. An entry of the list is \emph{admissible} if its text belongs to $\Reach(c)$, and $\Adm$ is the number of admissible entries.
+
+\subsection{Evidential value}
+
+Let $\ell(c\mid x)$ be the probability of the cipher given the plaintext and the method. The evidential value of a claimed plaintext $x^\ast$ is its posterior probability,
+\[
+V(x^\ast)=\frac{P(x^\ast)\,\ell(c\mid x^\ast)}{\sum_{x\in\Plain}P(x)\,\ell(c\mid x)} .
+\]
+This is the \emph{a posteriori} probability of \citet[Section~10]{shannon1949}. It takes for granted that the method is the right one and that the plaintext is on the list, two assumptions that favour the claimant. We need $\ell$ in two cases only. For a free key with $h=0$ and $e=0$, let $t(x)$ be the number of permutations $\tau\in\mathcal T$ for which $c$, read along $\tau$, has the same repetitions as $x$. With $\tau$ uniform on $\mathcal T$, the likelihood is proportional to $t(x)$, and under a uniform prior
+\begin{equation}\label{eq:vt}
+V(x^\ast)=\frac{t(x^\ast)}{\sum_{x\in\Plain}t(x)} .
+\end{equation}
+With a fixed key, an option is drawn uniformly among those able to produce $x$, then a cipher uniformly among those that this option sends to $x$.
+
+\begin{proposition}\label{prop:nadm}
+If $P$ is uniform on $\Plain$ and $\ell(c\mid\cdot)$ is constant on the admissible plaintexts, then $V(x^\ast)=1/\Adm$ for every admissible $x^\ast$.
+\end{proposition}
+\begin{proof}
+An entry that is not admissible has $\ell(c\mid x)=0$. The sum therefore has $\Adm$ equal terms, one of which is the numerator.
+\end{proof}
+\claim{D4}
+\noindent
+The second condition holds for simple substitution read directly \citep[Section~3.2]{lin2024}. \claim{I15} It often fails otherwise. In~\eqref{eq:vt}, $t$ varies from one admissible plaintext to another, and $V$ is then not $1/\Adm$.
+
+\subsection{A common unit}
+
+The two kinds of method are compared through the size of $\Reach(c)$.
+
+\begin{definition}
+The \emph{freedom} of a method on $c$ is $\Lambda=\log_2\lvert\Reach(c)\rvert$, in bits.
+\end{definition}
+
+For $A_1$, each distinct symbol receives a letter freely, so $\Lambda=s\log_2 26$. The freedom says how much a method can produce. To judge it, we compare it with the size of the list.
+
+\begin{proposition}\label{prop:expected}
+Let $\Plain$ and $\Reach(c)$ consist of texts of length $n$ over $26$ letters. If each listed plaintext is replaced by a uniformly random text, the expected number of admissible ones is
+\[
+E=\lvert\Plain\rvert\;\frac{2^{\Lambda}}{26^{\,n}} .
+\]
+\end{proposition}
+\begin{proof}
+A uniformly random text falls in $\Reach(c)$ with probability $\lvert\Reach(c)\rvert/26^{\,n}$. Sum over the list.
+\end{proof}
+\claim{D11}
+\noindent
+This count is not new. \citet[Section~14]{shannon1949} obtains the same product for a random cipher, with the likely messages in place of the list and the keys in place of the texts in $\Reach(c)$. We only apply it to the options and to the lists of actual proposals.
+
+If texts of several lengths or alphabets occur, one adds one such term for each format, with $26^{\,n}$ replaced by the number of strings of that format. We call $-\log_2E$ the \emph{balance} of a proposal, in bits. A negative balance means that chance alone is expected to supply more than one listed plaintext. A positive balance means that a listed plaintext would be a rare accident. The balance takes no account of the trials that an author did not publish, nor, unless stated, of the chance that a condition set by the author is met.
+
+The balance mixes the method with the size of the list. To separate the two, we also give the \emph{balance per entry}, $-\log_2\bigl(E/\lvert\Plain\rvert\bigr)$. It measures what the cipher imposes on a single candidate, however many others the author could have accepted. When all texts have length $n$, it equals $n\log_2 26-\Lambda$. \claim{D11} When a list mixes several formats, it is an average over the list, computed from the average probability of an entry, and the value of each format can be computed in the same way.
+
+For a method with a fixed key, we also give the \emph{chance rate}: the probability that at least one listed plaintext can be drawn from $c$ when the letters of the key are redistributed at random among its symbols. The chance rate does include the conditions.
+
+\subsection{Two settings and one rule}\label{sec:rule}
+
+Turning a published solution into a set of options requires judgement. We therefore count each proposal twice. The \emph{narrow} setting is the method as published, with its own parameters left free and with the variants that the author reports having tried. The \emph{wide} setting adds variants of the same type wherever the text leaves a choice open. Settings and lists were fixed before the comparison was computed. We keep a conclusion only if it holds in both settings.
+
+\section{The proposals}\label{sec:proposals}
+
+Table~\ref{tab:settings} gives the settings, whose exact form is in the file \texttt{claims\_settings.json} of the supplementary material.
+
+\begin{table}[tbp]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.65cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Proposal & Narrow setting & Wide setting adds \\
+\midrule
+Baber, Z13 & $h=0$, $e=0$. Grid of two rows of \GridColumns, null at the end of the first row, second row reversed, all \GridOrders\ column orders. List: \NamePairs\ pairs of male first name and surname with \ThirteenLength\ letters. & Null in any of the \GridCells\ cells, second row reversed or not. List: the four name formats mentioned in the podcast, \NameReadingsWide\ readings. \\
+Baber, Z32 & $A_1$. List: \pt{ESTIMATE}, a number, \pt{RADIAN} or \pt{RADIANS}, \pt{AND}, a number, \pt{INCHES}, with \ThirtytwoLength\ letters (\PhrasesBaberNarrow\ phrases). & Any phrase of our grammar giving one angle in radians and one length in inches (\PhrasesBaberWide\ phrases). \\
+Foxon, Z32 & $h=1$, $e=\ErrorsFoxonDigit$. Direct reading or the published path. List: the two published formulas with the numbers left free (\PhrasesFoxonNarrow\ phrases of \ThirtytwoLength\ letters). & \PathsFoxonWide\ paths: second row shifted by $0$ to \ShiftMax, any starting corner, two directions. List: that of Baber's wide setting and place names on the map (\PhrasesFoxonWide\ texts). \\
+Ziraoui, Z13 & Key of Z340, letters turned into digits, absolute differences, \TrifidAssignments\ Trifid assignments, final reading as published. List: \ShortNamesNarrow\ surnames and aliases of three or four letters already linked to the case. & Key of Z408, two other rules from letters to digits, signed differences, Trifid read by columns, any one letter dropped or changed. List: \ShortNamesWide\ short names, census included. \\
+Ziraoui, Z32 & Key of Z340, one kind of triangle read as another or not, two unread symbols dropped, a window of \DigitsWindow\ digits giving coordinates in the published zone and within $\SchoolRadius$ of a school, free anagram of the rest. List: phrases that score at least as well as the published one, followed by \pt{NORTH} and \pt{WEST}, one letter possibly missing. & Key of Z408, other rules from letters to digits, windows of \WindowsWide\ digits, any confusion of triangles, unread symbols taken as digits, any place on the map, any two compass words. \\
+\bottomrule
+\end{tabularx}
+\caption{Settings of the five proposals.}
+\label{tab:settings}
+\end{table}
+
+\paragraph{Baber, Z13.} The plaintext is \pt{MARVINMERRILL}. The scheme is described in a notebook by Henry, Giorgio and Wisniewski, who attribute it to Baber \citep{notebook2025}. The symbols are written in a grid of two rows of \GridColumns, with one empty cell added, the second row is read backwards, and the columns are permuted. The published order is $\GridOrder$. The podcast that presents the solution does not mention the reversal, as far as we could read it. With it, the name fits our transcription with no homophone and no error, provided the three circles are the same symbol. \claim{I9} The negative result of \citet{winchxyz2026} on grid orders does not cover this scheme, because their script reads both rows in the same direction. \claim{I10} Baber reports forming a very large set of names by combining lists and then eliminating them, mostly on grounds external to the cipher \citep{connelly2026}. \claim{I6} Such grounds are outside our count.
+
+\paragraph{Baber, Z32.} The plaintext is \pt{ESTIMATE FOUR RADIAN AND THREE INCHES}. It fits in direct reading, and so does an earlier proposal, \pt{ESTIMATE FOUR RADIANS AND FIVE INCHES}, which \citet{grinell2020} credits to Andrew Gray. \claim{I11}
+
+\paragraph{Foxon, Z32.} Foxon names two possible plaintexts and illustrates one, \pt{TWELVE INCHES ALONG THE THREE RADIANS}, with a transposition borrowed from Z340 and \ErrorsFoxon\ declared errors. Foxon does not present it as the true solution \citep{foxon2023}. \claim{I7} We include it because its freedoms are clearly stated, not to refute a claim that Foxon does not make.
+
+\paragraph{Ziraoui, Z13 and Z32.} Ziraoui applies the key of Z340 to both ciphers \citep{ziraoui2021}. Where a symbol is read as a letter, the key agrees with the one published by \citet{oranchak2024}. \claim{I13} In Z13 the letters are turned into digits, differences are taken between neighbours and the Trifid cipher is applied. The result, \pt{KAYR}, is read as \pt{KAY} or \pt{KAYE}. In Z32, \DigitsWindow\ symbols are read as coordinates, \SymbolsDropped\ are dropped and the \LettersAnagram\ remaining letters are rearranged into \pt{LABOR DAY FIND NORT WEST}. Neither reading belongs to the family of Definition~\ref{def:free}, which is why Definition~\ref{def:fixed} is needed. \claim{I12} For the phrase, we score a sequence of words by the sum of the logarithms of their frequencies in American books of 1950--1969, divided by the number of letters. A phrase is on the list if its score is at least that of \pt{LABOR DAY FIND}. The published location is accepted as valid without further test.
+
+\section{Results}\label{sec:results}
+
+Table~\ref{tab:balance} gives the freedom, the balance and the balance per entry of each proposal, and Figure~\ref{fig:balance} shows the balances. Table~\ref{tab:trials} gives the results of random trials. For Ziraoui on Z32 the balance is computed twice. Before the condition, it counts all windows that could have given coordinates. After it, it counts only the windows that pass, and so leaves out the chance of passing.
+
+\begin{table}[tbp]
+\centering\small
+\input{tab_balance}
+\caption{Freedom $\Lambda$, balance and balance per entry of the list, in bits. Ziraoui's lists mix several formats, except on Z32 in the narrow setting. Their balance per entry is an average over the list, computed from the average probability of an entry. ``Condition'' is the requirement that the digits give coordinates in the accepted zone. The last column says whether the balance keeps the same sign in both settings. It is not a conclusion by itself: for Ziraoui on Z32, the sign in the wide setting depends on whether the condition is counted.}
+\label{tab:balance}
+\end{table}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/balance.pdf}
+\caption{Balance of each proposal in the narrow and wide settings. To the left of zero, chance alone is expected to supply more than one listed plaintext.}
+\label{fig:balance}
+\end{figure}
+
+\begin{table}[tbp]
+\centering
+\input{tab_trials}
+\caption{Share of random trials in which the method succeeds. For Ziraoui, success means that at least one listed plaintext can be drawn from the cipher. For Foxon, it means that the random text itself is admissible. The two kinds of trial are not comparable with each other.}
+\label{tab:trials}
+\end{table}
+
+\subsection{Conclusions that hold in both settings}
+
+\paragraph{Z13 does not single out \pt{MARVINMERRILL}.} In the narrow setting, \BaberAdmNarrow\ of the \NamePairs\ pairs on the list (\BaberAdmDistinct\ distinct strings) meet the same conditions as the published name. Under a prior that is uniform on the pairs, equation~\eqref{eq:vt} gives
+\[
+V(\pt{MARVINMERRILL})=\frac{\BaberTClaimedNarrow}{\BaberTSumNarrow}\approx\BaberVNarrow .
+\]
+The numerator is \BaberTClaimedNarrow\ because two column orders give this name: the published one, and the one that exchanges columns \SwapColumns, whose only effect is to exchange positions \SwapPositions, both of them circles. In the wide setting, \BaberAdmWide\ readings are admissible, and under a prior uniform on the readings $V=\BaberTClaimedWide/\BaberTSumWide\approx\BaberVWide$. \claim{S1} The conclusion does not depend on the doubtful circles. If one or all of them differ, there are between \BaberAdmOtherMinNarrow\ and \BaberAdmOtherMaxNarrow\ admissible pairs in the narrow setting and between \BaberAdmOtherMinWide\ and \BaberAdmOtherMaxWide\ admissible readings in the wide one, and \pt{MARVINMERRILL} is no longer among them. \claim{S1,I9}
+
+\paragraph{Passing Foxon's conditions proves little.} A uniformly random text of \ThirtytwoLength\ letters is admissible with probability \FoxonRandomNarrow\ in the narrow setting and \FoxonRandomWide\ in the wide one. \claim{S2} Even in the narrow setting, the fact that a text passes is therefore worth about $\FoxonBitsNarrow$ bits. \claim{S2} This agrees with Foxon, who does not claim to have solved Z32. \claim{I7}
+
+\paragraph{Z32 does not single out Ziraoui's phrase.} With the same letters and the same coordinates, \ZiraouiRivals\ other groups of words score as well as \pt{LABOR DAY FIND} or better, for example \pt{ALBANY DID FOR}. Counting each order of the words as a phrase, there are \ZiraouiOrderedPhrases\ such phrases. All use the same letters and coordinates, hence have the same likelihood. Under a prior that is uniform on ordered phrases, each adds to the denominator of $V$ a term equal to the numerator, so $V$ cannot exceed $1/\ZiraouiOrderedPhrases$, or \ZiraouiVBound, in either setting. \claim{S3} If the order of the words is ignored, the bound is only $1/\ZiraouiWordGroups$. \claim{S3} The criterion measures the frequency of words, not the meaning of the phrase. A reader may well find \pt{LABOR DAY FIND} more meaningful than its rivals, and we have not measured that.
+
+\paragraph{One comparison holds: on Z32, Foxon's method constrains a plaintext the least.} Foxon's balance is the lowest of the three in both settings. \claim{S7} The size of the lists does not explain it. For a single candidate, the cipher imposes \EntryFoxonThirtytwoNarrow\ bits under Foxon's method in the narrow setting and \EntryFoxonThirtytwoWide\ in the wide one, against \EntryBaberThirtytwoNarrow\ under Baber's in both. \claim{S7} Under Ziraoui's, the lowest value over all formats is \EntryLowZiraouiThirtytwoNarrow\ bits in the narrow setting and \EntryLowZiraouiThirtytwoWide\ in the wide one, whether or not the condition is counted.\footnote{A format is a number of digits and a number of letters. The narrow setting has one, \FormatOnlyNarrow. The wide setting has \FormatsWide, and Table~\ref{tab:balance} gives the average over the list, \FormatMeanBefore\ bits before the condition and \FormatMeanAfter\ after it. Before the condition, the values go from \FormatLowBefore\ bits (\FormatLowBeforeName) to \FormatHighBefore\ (\FormatHighBeforeName). After it, they go from \FormatLowAfter\ (\FormatLowAfterName) to \FormatHighAfter\ (\FormatHighAfterName), and no text of the other \FormatsWideNone\ formats passes. All the values are in the file \texttt{results/bilan/PER\_ENTRY.md} of the supplementary material.} \claim{S7} The gap between Foxon and Baber comes from the transpositions and the errors that Foxon's method allows. \claim{S7} The balances do not settle the order of Ziraoui and Baber on Z32. Ziraoui's balance per entry is the higher of the two, since an entry there is a place together with a phrase, but the list of such entries is so long that in the wide setting the order of the balances depends on whether the condition on the coordinates is counted.
+
+\subsection{Results that reverse}
+
+The following results change direction between the settings, and we draw no conclusion from them. The same holds for every balance whose sign changes in Table~\ref{tab:balance}.
+
+\begin{itemize}
+\item \emph{Ziraoui, Z13.} A random key yields a listed name in \ChanceZThirteenNarrow\ of cases in the narrow setting (standard error \ChanceErrorZThirteenNarrow) and in \ChanceZThirteenWide\ in the wide one (\ChanceErrorZThirteenWide). \claim{S4}
+\item \emph{Ziraoui, Z32.} The corresponding rates are \ChanceZThirtytwoNarrow\ (\ChanceErrorZThirtytwoNarrow) and \ChanceZThirtytwoWide\ (\ChanceErrorZThirtytwoWide). \claim{S5}
+\item \emph{Ziraoui, both ciphers.} Both solutions use the same key, and a joint success is harder to obtain by accident than a single one. One random key succeeds on both ciphers in \JointHitsNarrow\ of \JointKeysNarrow\ cases in the narrow setting, and in \JointHitsWide\ of \JointKeysWide\ (\JointShareWide) in the wide one. \claim{S8}
+\item \emph{Baber, Z32.} The balance goes from \BalanceBaberThirtytwoNarrow\ to \BalanceBaberThirtytwoWide\ bits. \claim{S6}
+\end{itemize}
+
+\noindent
+The narrow rates are favourable to Ziraoui and should be reported as such. They do not say how likely the two solutions are to be right. A chance rate is the probability of a success given a random key, not the probability that a success is an accident. It also ignores the variants that were tried and not published. In the other direction, the wide rates do not show that the two solutions are accidents. They show that the verdict rests on choices that the published text does not settle.
+
+\paragraph{The two methods on Z13.} Ziraoui's balance exceeds Baber's in both settings, \BalanceZiraouiThirteenNarrow\ against \BalanceBaberThirteenNarrow\ bits and \BalanceZiraouiThirteenWide\ against \BalanceBaberThirteenWide\ bits, but this does not rank the two methods. \claim{S9} The gap is \GapThirteenNarrow\ bits in the narrow setting and \GapThirteenWide\ in the wide one, and the ratio of the sizes of the two lists alone is worth \GapThirteenListsNarrow\ and \GapThirteenListsWide\ bits. \claim{S9} Per entry, the two methods are equally free to within one bit, and their order reverses. The cipher imposes \EntryZiraouiThirteenNarrow\ bits on a candidate under Ziraoui's method and \EntryBaberThirteenNarrow\ under Baber's in the narrow setting, then \EntryZiraouiThirteenWide\ and \EntryBaberThirteenWide\ in the wide one. \claim{S9} Ziraoui's figures are averages over a list that mixes names of three and four letters. A name of four letters follows the same pattern (\EntryZiraouiFourNarrow\ then \EntryZiraouiFourWide\ bits). A name of three letters is less constrained than Baber's full names in both settings (\EntryZiraouiThreeNarrow\ and \EntryZiraouiThreeWide\ bits). \claim{S9} We looked at this split after seeing the averages, and we do not count it as a conclusion.
+
+\section{Checks and limits}\label{sec:limits}
+
+\paragraph{Checks.} The results above were recomputed by separate and simpler programs. For Baber on Z13, both counts and the sums of equation~\eqref{eq:vt} were redone in full. For Ziraoui's chance rates, the two programs agree key by key: \CheckHitsThirteenNarrow\ successes on \CheckKeysThirteenNarrow\ keys and \CheckHitsThirteenWide\ on \CheckKeysThirteenWide\ for Z13, \CheckHitsThirtytwoNarrow\ on \CheckKeysThirtytwoNarrow\ and \CheckHitsThirtytwoWide\ on \CheckKeysThirtytwoWide\ for Z32, in the narrow and wide settings respectively. The published rates use \ChanceKeysZThirteenNarrow, \ChanceKeysZThirteenWide, \ChanceKeysZThirtytwoNarrow\ and \ChanceKeysZThirtytwoWide\ keys in the same order. The joint successes on both ciphers were also recounted on all the keys used, with the same result. The balances were recomputed by independent formulas, except for the number of listed phrases of Ziraoui on Z32, which was bracketed by rounding in both directions. The number of texts that Ziraoui's method can draw from Z32 before the condition was recounted format by format.
+
+\paragraph{Transcription.} The ciphers were read on magnified images by an AI model, Claude, while the published counts of symbols were already known, so the reading was not blind. The author checked positions \CirclePositions\ of Z13 on the same black and white image and also saw identical circles. \claim{I1} An independent blind reading, on a better image, would be welcome.
+
+\paragraph{Settings and lists.} The settings and lists were fixed before the comparison was computed, but the published plaintexts were known, and we made sure that those of Baber, Gray and Foxon were on the lists. The narrow setting favours the authors, because it repeats choices made after the result was seen. The wide setting is our own reading of what each text leaves open. A reader who finds it too generous should look at the narrow column, and will see that our three conclusions do not depend on the wide one.
+
+\paragraph{A list that is not reproduced.} The list of short names used for Ziraoui on Z13 in the narrow setting contains only names published by others before 2021. It includes persons who were never charged, so neither this note nor the supplementary material reproduces it. The supplementary material gives instead its sources, the rule by which it was built, the number of names of each length (\NamesThreeNarrow\ of three letters and \NamesFourNarrow\ of four) and a digest of the file. This is enough to recompute the narrow balance of Ziraoui on Z13, but not the narrow chance rate, nor the narrow count of joint successes, unless the list is first rebuilt from its sources. The wide list is given without the \WithheldWide\ forms that occur in no census file. This leaves the wide chance rate unchanged.
+
+\paragraph{Meaning.} No human judgement of meaning enters the counts. The fair test of \pt{LABOR DAY FIND} against its rivals would be a blind rating by readers, with the criterion fixed in advance.
+
+\paragraph{Evidence outside the cipher.} A solution that the cipher cannot establish may still be supported from outside, for instance by worksheets, by the source of the text or by a solid link with a solved cipher \citep{oranchak2024}. As \citet{shapiro2026} stresses, a claim that fails such a test is uncertain, not necessarily false.
+
+\section{Conclusion}
+
+Counting the freedoms of published solutions in a common unit gives a mixed picture. For two of them, Baber's on Z13 and Ziraoui's on Z32, the cipher does not single out the published plaintext, in either setting. For a third, Foxon's, passing the conditions proves little. For the other two the answer depends on the open choices, and an honest account must say so. The comparison of methods is just as sensitive. On Z13, what separates the balances of Ziraoui and Baber is mostly the number of names that each could have accepted, not the freedom that each method leaves to a single name. The practical lesson is for future claims. An author who states every option in advance, together with the list of plaintexts that would have been accepted, allows the count to be made, and allows a favourable result to be believed.
+
+\section*{Data, code and use of AI}
+
+The transcriptions, the settings, the lists, the scripts and the results are in the supplementary material that accompanies this note, except for the names withheld as explained in Section~\ref{sec:limits}.
+% DOI of the supplementary material: add it to the sentence above once the archive is deposited.
+ The images of the letters are not included, and their sources are given instead. Every computed number in this note is written by a script. The name lists come from the 1990 census files \citep{census1990}. The dictionary (\DictionaryWords\ words) comes from SCOWL \citep{scowl}, the word frequencies from Google Books \citep{ngrams}, the schools and places from GNIS \citep{gnis} and the geomagnetic frame from IGRF-14 \citep{igrf14}. 
+
+The transcriptions, the programs, the calculations, the literature search and the text of this draft were produced with Claude Opus 5.6, an AI model of Anthropic (identifier \texttt{claude-opus-5-6}), used through Claude Code in December 2026. The author directed the work, set the rules and approved the definitions, the settings and the register of claims. The author used Claude to survey what had already been done on the subject, to find where a contribution was possible, and for help with the calculations and the writing. The repository of \citet{winchxyz2026} was also produced with Claude, so its agreement with ours on the transcription is not fully independent.
+
+\medskip
+\noindent
+{\footnotesize Working draft: in the references, $\dagger$ marks a source that has not been read in full.}
+
+\bibliographystyle{plainnat}
+\small
+\bibliography{refs}
+
+\end{document}

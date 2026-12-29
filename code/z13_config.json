@@ -1,0 +1,53 @@
+{
+  "_comment": "Every hand-entered input of the Z13 counting scripts lives here. Status 'provisional' = not yet verified in claims.md.",
+  "names_package": {
+    "url": "https://files.pythonhosted.org/packages/44/4e/f9cb7ef2df0250f4ba3334fbdabaa94f9c88097089763d8e85ada8092f84/names-0.3.0.tar.gz",
+    "sha256": "726e46254f2ed03f1ffb5d941dae3bc67c35123941c29becd02d48d0caa2a671",
+    "local": "data/raw/names-0.3.0.tar.gz",
+    "first": "names-0.3.0/names/dist.male.first",
+    "last": "names-0.3.0/names/dist.all.last",
+    "status": "verified by checksum"
+  },
+  "z13": {
+    "_comment": "Equality classes are read from this transcription, never typed here. 'alternatives' split doubtful symbols: each entry lists the positions (1-based) read as a different symbol.",
+    "transcription": "data/z13.csv",
+    "alternatives": {"position 5 differs": [[5]], "position 7 differs": [[7]], "position 9 differs": [[9]], "positions 5, 7 and 9 all differ": [[5], [7], [9]]},
+    "claim": "I1",
+    "status": "verified by image reading in claims.md (I1), with a reservation on positions 5, 7 and 9"
+  },
+  "ciphers": {
+    "Z408": {"n": 408, "s": 54, "claim": "I4", "status": "verified in claims.md, see reservations"},
+    "Z340": {"n": 340, "s": 63, "claim": "I4", "status": "sourced, not recounted"},
+    "Z32": {"n": 32, "s": 29, "claim": "I2", "status": "verified in claims.md, see reservations"},
+    "Z13": {"n": 13, "s": 8, "claim": "I2", "status": "verified in claims.md, see reservations"}
+  },
+  "entropy": {
+    "register_value": 1.5,
+    "grid": [0.6, 1.0, 1.3, 1.5, 1.75, 2.0, 2.3, 3.0, 4.14],
+    "shannon_1951": {
+      "_comment": "As reported in data/PROVENANCE.md, section 4 (paper not read in full).",
+      "short_context": 2.3, "long_context": 1.0, "bounds_27": [0.6, 1.3], "to_26_letters": [5.5, 4.5]
+    },
+    "claim": "I3",
+    "status": "to be corrected"
+  },
+  "annex": {"top_first": 300, "top_last": 2000},
+  "simulation": {"seed": 20261229, "parts": 8, "null_corpora": 2000, "bootstrap": 400, "monte_carlo_draws": 4000000},
+  "confidence": 0.95,
+  "values_to_confirm": {
+    "_comment": "Values announced in claims.md (C2) and in the registry review; only compared with the output, never copied into it.",
+    "pairs, full list": ["full.pairs", 18039638, 0],
+    "pairs, non-zero frequencies": ["nonzero.pairs", 3728509, 0],
+    "A0, full list": ["full.observed.A0", 0, 0],
+    "A1, full list": ["full.observed.A1", 2, 0],
+    "B0, full list": ["full.observed.B0", 1278999, 0],
+    "B1, full list": ["full.observed.B1", 2036500, 0],
+    "A1, non-zero frequencies": ["nonzero.observed.A1", 0, 0],
+    "B0, non-zero frequencies": ["nonzero.observed.B0", 269564, 0],
+    "A1 prediction, uniform letters": ["full.predicted.uniform.A1", 1.52, 2],
+    "A1 prediction, uniform, non-zero": ["nonzero.predicted.uniform.A1", 0.31, 2],
+    "A1 prediction, real frequencies by position": ["full.predicted.positional_pooled.A1", 14.6, 1],
+    "A1 with a middle initial": ["annex.middle_initial_direct", 49, 0],
+    "B0 among the most common names": ["annex.top_profile_b", 6246, 0]
+  }
+}

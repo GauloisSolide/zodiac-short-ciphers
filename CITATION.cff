@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these data or programs, please cite the working paper below."
+title: "Supplementary material to: What do published solutions of the Zodiac's short ciphers prove?"
+version: "2026-12-29"
+authors:
+  - family-names: Djedai
+    given-names: Raphaël
+preferred-citation:
+  type: unpublished
+  title: "What do published solutions of the Zodiac's short ciphers prove? A common accounting of their freedoms"
+  authors:
+    - family-names: Djedai
+      given-names: Raphaël
+  year: 2026
+  notes: "Working paper, not peer reviewed"

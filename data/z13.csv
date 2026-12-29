@@ -1,0 +1,14 @@
+pos,line,symbol_id,glyph,description,confidence,alternative_readings
+1,1,A,A,Latin capital A,high,
+2,1,E,E,Latin capital E,high,
+3,1,N,N,Latin capital N,high,
+4,1,CROSSHAIR,⌖,circle with a cross whose arms extend outside,high,
+5,1,CIRC8,⑧,circle enclosing an 8-like or crossed figure,medium,inner figure not fully resolved; same structure as the other two circles on the colour copy; a different symbol cannot be excluded
+6,1,K,K,Latin capital K,high,
+7,1,CIRC8,⑧,circle enclosing an 8-like or crossed figure,medium,inner figure not fully resolved; same structure as the other two circles on the colour copy; a different symbol cannot be excluded
+8,1,M,M,Latin capital M,high,
+9,1,CIRC8,⑧,circle enclosing an 8-like or crossed figure,medium,inner figure not fully resolved; same structure as the other two circles on the colour copy; a different symbol cannot be excluded
+10,1,HOOK_T,⟂,inverted T whose right arm curls up,medium,inverted T; anchor; Z32 position 8 is similar but curls on both sides
+11,1,N,N,Latin capital N,high,
+12,1,A,A,Latin capital A,high,
+13,1,M,M,Latin capital M,high,

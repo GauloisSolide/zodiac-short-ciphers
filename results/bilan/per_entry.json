@@ -1,0 +1,230 @@
+{
+ "definition": "minus log2 of the probability that one listed entry, replaced by a uniform text of its format, can be drawn",
+ "baber_z13": {
+  "narrow": 13.154475724342376,
+  "wide": 9.502812738589107
+ },
+ "baber_z32": {
+  "narrow": 14.101319154423276,
+  "wide": 14.101319154423278
+ },
+ "foxon_z32": {
+  "narrow": 2.2537011711003956,
+  "wide": 0.00010459918223304498
+ },
+ "ziraoui_z13": {
+  "narrow": {
+   "mean_over_list": 13.547062237191131,
+   "names_of_3_letters": 3,
+   "names_of_4_letters": 12,
+   "3_letters": 11.576606512805146,
+   "4_letters": 15.434587507932719
+  },
+  "wide": {
+   "mean_over_list": 8.517801533942967,
+   "names_of_3_letters": 973,
+   "names_of_4_letters": 5667,
+   "3_letters": 7.699877887706879,
+   "4_letters": 8.720341990266595
+  }
+ },
+ "z13_gap_ziraoui_minus_baber": {
+  "narrow": {
+   "mean_over_list": 0.3925865128487551,
+   "3_letters": -1.5778692115372301,
+   "4_letters": 2.2801117835903426
+  },
+  "wide": {
+   "mean_over_list": -0.9850112046461401,
+   "3_letters": -1.8029348508822274,
+   "4_letters": -0.7824707483225115
+  }
+ },
+ "ziraoui_z32": {
+  "narrow": {
+   "before_condition": {
+    "lowest_over_formats": 65.85709201896036,
+    "highest_over_formats": 65.85709201896036,
+    "formats": 1,
+    "mean_over_list": 65.85709201896036,
+    "balance_all_formats": 15.487250450205904,
+    "by_format": {
+     "10 digits + 20 letters": 65.85709201896036
+    },
+    "formats_with_no_text": []
+   },
+   "after_condition": {
+    "lowest_over_formats": 70.2331535509812,
+    "highest_over_formats": 70.2331535509812,
+    "formats": 1,
+    "mean_over_list": 70.2331535509812,
+    "balance_all_formats": 19.863311982226744,
+    "by_format": {
+     "10 digits + 20 letters": 70.2331535509812
+    },
+    "formats_with_no_text": []
+   },
+   "recounted_before_condition": true
+  },
+  "wide": {
+   "before_condition": {
+    "lowest_over_formats": 48.8927440683033,
+    "highest_over_formats": 61.399919997097996,
+    "formats": 18,
+    "mean_over_list": 56.19123948981993,
+    "balance_all_formats": -7.741962061893398,
+    "by_format": {
+     "6 digits + 21 letters": 51.034034270196955,
+     "6 digits + 22 letters": 49.47921664453986,
+     "6 digits + 23 letters": 48.8927440683033,
+     "6 digits + 24 letters": 53.14542962890111,
+     "6 digits + 25 letters": 51.859920298296615,
+     "6 digits + 26 letters": 54.5589946506428,
+     "8 digits + 19 letters": 55.80639548287342,
+     "8 digits + 20 letters": 54.11463705358953,
+     "8 digits + 21 letters": 53.57615471730834,
+     "8 digits + 22 letters": 52.24890701671474,
+     "8 digits + 23 letters": 56.4921256289374,
+     "8 digits + 24 letters": 56.55246129216488,
+     "10 digits + 17 letters": 60.324539029704404,
+     "10 digits + 18 letters": 58.573433186406135,
+     "10 digits + 19 letters": 58.22143298215228,
+     "10 digits + 20 letters": 57.22400932040118,
+     "10 digits + 21 letters": 61.399919997097996,
+     "10 digits + 22 letters": 59.675143811939705
+    },
+    "formats_with_no_text": []
+   },
+   "after_condition": {
+    "lowest_over_formats": 55.22169376909372,
+    "highest_over_formats": 70.22589059732296,
+    "formats": 15,
+    "mean_over_list": 64.57342288097692,
+    "balance_all_formats": 0.6402213292635959,
+    "by_format": {
+     "6 digits + 22 letters": 57.20583665013274,
+     "6 digits + 23 letters": 55.22169376909372,
+     "6 digits + 24 letters": 63.7223862936072,
+     "6 digits + 25 letters": 59.38665239919479,
+     "8 digits + 19 letters": 62.5142681655193,
+     "8 digits + 20 letters": 60.66805147262089,
+     "8 digits + 21 letters": 61.15674601362505,
+     "8 digits + 22 letters": 60.855929806013776,
+     "8 digits + 23 letters": 65.7589121696323,
+     "8 digits + 24 letters": 65.61135498121845,
+     "10 digits + 17 letters": 67.8052725115025,
+     "10 digits + 18 letters": 66.6472422208665,
+     "10 digits + 19 letters": 65.54978734619908,
+     "10 digits + 20 letters": 64.24046508261745,
+     "10 digits + 22 letters": 70.22589059732296
+    },
+    "formats_with_no_text": [
+     "6 digits + 21 letters",
+     "6 digits + 26 letters",
+     "10 digits + 21 letters"
+    ]
+   },
+   "recounted_before_condition": true
+  }
+ },
+ "checks": {
+  "z13_order_reverses": true,
+  "z13_gap_below_one_bit": true,
+  "z32_foxon_lowest_in_both": true
+ },
+ "marvinmerrill_orders": {
+  "published": [
+   6,
+   5,
+   1,
+   2,
+   3,
+   7,
+   4
+  ],
+  "found": [
+   {
+    "column_labels": [
+     6,
+     5,
+     1,
+     2,
+     3,
+     7,
+     4
+    ],
+    "columns_read": [
+     3,
+     4,
+     5,
+     7,
+     2,
+     1,
+     6
+    ],
+    "positions": [
+     3,
+     4,
+     5,
+     2,
+     1,
+     6,
+     11,
+     10,
+     9,
+     7,
+     12,
+     13,
+     8
+    ]
+   },
+   {
+    "column_labels": [
+     6,
+     5,
+     1,
+     2,
+     4,
+     7,
+     3
+    ],
+    "columns_read": [
+     3,
+     4,
+     7,
+     5,
+     2,
+     1,
+     6
+    ],
+    "positions": [
+     3,
+     4,
+     5,
+     2,
+     1,
+     6,
+     11,
+     10,
+     7,
+     9,
+     12,
+     13,
+     8
+    ]
+   }
+  ],
+  "columns_that_differ_from_the_published_order": [
+   [
+    5,
+    7
+   ]
+  ],
+  "positions_exchanged": [
+   [
+    7,
+    9
+   ]
+  ]
+ }
+}

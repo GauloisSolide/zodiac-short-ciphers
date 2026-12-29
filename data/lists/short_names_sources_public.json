@@ -1,0 +1,64 @@
+{
+ "rule_narrow": "Surnames and aliases of 3 or 4 letters, attached to the case in print or online before 2021-01-01 by a source other than Ziraoui. Surname: last word of the name, with a particle joined to it; accents, spaces and hyphens removed. Left out: accusations of 2021 or later, masked names, first names alone, and one alias whose first dated trace is of October 2021.",
+ "rule_wide": "The narrow list, plus every first name (male or female) and surname of 3 or 4 letters in the 1990 census files.",
+ "names_by_length": {
+  "narrow": {
+   "3": 3,
+   "4": 12
+  },
+  "wide": {
+   "3": 973,
+   "4": 5667
+  }
+ },
+ "accessed": "2026-12-29",
+ "sources": {
+  "S1": {
+   "what": "M. Cole, People Accused of Being the Zodiac Killer, zodiacrevisited.com",
+   "url": "https://zodiacrevisited.com/people-accused-of-being-the-zodiac-killer/",
+   "published": "2015-04-23",
+   "modified": "2021-10-17",
+   "use": "named entries whose year of accusation is 2020 or earlier"
+  },
+  "S2": {
+   "what": "Forum post 'POIs in the Zodiac Case', 74 entries",
+   "url": "https://www.tapatalk.com/groups/zodiackillerfr/is-there-an-alphabetical-who-s-who-in-the-zodiac-c-t7601.html",
+   "published": "2019-10-02",
+   "use": "surnames of 3 or 4 letters"
+  },
+  "S3": {
+   "what": "Forum post on the aliases of one person, zodiackiller.forumotion.com, topic 191 (its address contains the name)",
+   "published": "2015-07-25",
+   "modified": "2016-06-08",
+   "use": "aliases; the post gives no source for them"
+  },
+  "S4": {
+   "what": "M. Butterfield, zodiackillerfacts.com, posts of 2010-07-14 and 2010-07-19",
+   "url": "https://zodiackillerfacts.com/2010/07/",
+   "published": "2010-07",
+   "use": "short forms used in the posts"
+  },
+  "S5": {
+   "what": "Portland Monthly, article of 2020-12-16",
+   "url": "https://www.pdxmonthly.com/news-and-city-life/2020/12/what-if-you-solved-the-zodiac-killer-mystery-and-no-one-believed-you",
+   "published": "2020-12-16",
+   "use": "one short form"
+  },
+  "S6": {
+   "what": "Wikipedia, Zodiac Killer, revision 997273227",
+   "url": "https://en.wikipedia.org/w/index.php?title=Zodiac_Killer&oldid=997273227",
+   "published": "2020-12-30",
+   "use": "cross-check, adds no form"
+  }
+ },
+ "forms_per_source": {
+  "S1": 2,
+  "S2": 10,
+  "S3": 5,
+  "S4": 2,
+  "S5": 1,
+  "S6": 1
+ },
+ "reading": "S1 to S5 were read through a summarising tool and no copy was kept; S6 was read as wikitext",
+ "warning": "To be listed by these sources is not evidence of anything."
+}

@@ -1,0 +1,45 @@
+{
+ "Baber Z32 narrow: admissible": 9,
+ "Baber Z32 wide: admissible": 44,
+ "Ziraoui Z13 narrow: keys with a hit": {
+  "keys": 400000,
+  "independent": 30,
+  "script": 30,
+  "same_keys_one_by_one": true
+ },
+ "Ziraoui Z13 wide: keys with a hit": {
+  "keys": 3000,
+  "independent": 603,
+  "script": 603,
+  "same_keys_one_by_one": true
+ },
+ "Ziraoui Z32 narrow, any place: keys with a hit": {
+  "keys": 600,
+  "independent": 10,
+  "script": 10,
+  "same_keys_one_by_one": true
+ },
+ "Ziraoui Z32 narrow, 1970: keys with a hit": {
+  "keys": 12000,
+  "independent": 13,
+  "script": 13,
+  "same_keys_one_by_one": true
+ },
+ "Baber Z13 narrow: share of names admissible": {
+  "independent": 0.00064,
+  "script": 0.0006942489644193525,
+  "standard_error": 4.810575032915686e-05
+ },
+ "Ziraoui Z13 narrow: chance rate on new keys": {
+  "keys": 1600000,
+  "hits": 151,
+  "chance_rate": 9.4375e-05,
+  "se": 7.680128579652818e-06,
+  "first_estimate": 7.5e-05,
+  "difference_in_se": 1.2340905144199519
+ },
+ "Ziraoui Z32: word sets with the published letters": {
+  "independent": 10,
+  "script": 10
+ }
+}

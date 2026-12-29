@@ -1,0 +1,218 @@
+{
+ "random_keys": 400000,
+ "settings": {
+  "narrow": {
+   "names": 15,
+   "results": [
+    "DNZI",
+    "G_OE",
+    "KAYR",
+    "Q_CJ",
+    "UAMW",
+    "XNBS"
+   ],
+   "decodable_texts": 18,
+   "Lambda_bits": 4.169925001442312,
+   "admissible": 2,
+   "admissible_names": [
+    "KAY",
+    "KAYE"
+   ],
+   "expected_uniform": 0.0012531964978238412,
+   "balance_bits": 9.640171641582612,
+   "chance_rate": 7.5e-05,
+   "chance_rate_se": 1.3692550438103194e-05,
+   "random_keys_used": 400000,
+   "condition_met_rate": 0.0242825,
+   "chance_rate_given_condition": 0.0030886440852465765,
+   "without_names_known_from_S3_only": {
+    "names": 12,
+    "admissible_names": [
+     "KAYE"
+    ],
+    "chance_rate": 1.5e-05
+   },
+   "variant_at_most_three_digits": {
+    "same_results_on_the_cipher": true,
+    "chance_rate": 8e-05
+   }
+  },
+  "wide": {
+   "names": 6640,
+   "results": [
+    "DNZI",
+    "EMIR",
+    "G_OE",
+    "IYEW",
+    "JBRI",
+    "KAYR",
+    "Q_CJ",
+    "RZJS",
+    "SCWE",
+    "UAMW",
+    "WOSJ",
+    "XNBS"
+   ],
+   "decodable_texts": 1308,
+   "Lambda_bits": 10.353146825498083,
+   "admissible": 21,
+   "admissible_names": [
+    "AMIR",
+    "DAZI",
+    "EMIG",
+    "EMIL",
+    "GIOE",
+    "GLOE",
+    "GOE",
+    "IYER",
+    "JERI",
+    "KAER",
+    "KAR",
+    "KARR",
+    "KAUR",
+    "KAY",
+    "KAYA",
+    "KAYE",
+    "KAYS",
+    "LYEW",
+    "MAYR",
+    "MIR",
+    "SCEE"
+   ],
+   "expected_uniform": 18.11566664973158,
+   "balance_bits": -4.179165992291321,
+   "chance_rate": 0.196225,
+   "chance_rate_se": 0.0019857035867356944,
+   "random_keys_used": 40000,
+   "condition_met_rate": 0.19635,
+   "chance_rate_given_condition": 0.999363381716323
+  }
+ },
+ "likelihood_narrow": {
+  "by_name": {
+   "KAY": 1.1798392294284516e-17,
+   "KAYE": 4.7086666431746034e-17
+  },
+  "Z_uniform_prior": 3.9256705817353694e-18,
+  "V": {
+   "KAY": 0.20036308954327248,
+   "KAYE": 0.7996369104567277
+  }
+ },
+ "steps_opened_in_turn": [
+  {
+   "step": "published method",
+   "Lambda_bits": 4.169925001442312,
+   "admissible": 2,
+   "random_keys": 40000,
+   "chance_rate": 7.5e-05,
+   "se": 4.3299646361142486e-05
+  },
+  {
+   "step": "+ key of Z340 or Z408",
+   "Lambda_bits": 4.169925001442312,
+   "admissible": 2,
+   "random_keys": 40000,
+   "chance_rate": 0.000125,
+   "se": 5.5898205472090066e-05
+  },
+  {
+   "step": "+ three letter-to-digit rules",
+   "Lambda_bits": 4.169925001442312,
+   "admissible": 2,
+   "random_keys": 40000,
+   "chance_rate": 0.000825,
+   "se": 0.00014355481313770013
+  },
+  {
+   "step": "+ reading of position 10",
+   "Lambda_bits": 4.169925001442312,
+   "admissible": 2,
+   "random_keys": 40000,
+   "chance_rate": 0.001,
+   "se": 0.0001580348062927911
+  },
+  {
+   "step": "+ signed differences",
+   "Lambda_bits": 4.169925001442312,
+   "admissible": 2,
+   "random_keys": 40000,
+   "chance_rate": 0.001,
+   "se": 0.0001580348062927911
+  },
+  {
+   "step": "+ Trifid read by columns",
+   "Lambda_bits": 5.169925001442312,
+   "admissible": 2,
+   "random_keys": 40000,
+   "chance_rate": 0.001375,
+   "se": 0.00018527745241933783
+  },
+  {
+   "step": "+ any one letter dropped or changed",
+   "Lambda_bits": 10.353146825498083,
+   "admissible": 2,
+   "random_keys": 40000,
+   "chance_rate": 0.0187,
+   "se": 0.0006773165803374372
+  },
+  {
+   "step": "+ all short names of the census",
+   "Lambda_bits": 10.353146825498083,
+   "admissible": 21,
+   "random_keys": 40000,
+   "chance_rate": 0.196225,
+   "se": 0.0019857035867356944
+  }
+ ],
+ "likelihood_wide": {
+  "by_name": {
+   "AMIR": 8.849315878873452e-21,
+   "DAZI": 7.61122976939699e-21,
+   "EMIG": 7.889012602078603e-21,
+   "EMIL": 8.450564134851021e-21,
+   "GIOE": 7.615087002450393e-21,
+   "GLOE": 9.059228803013108e-21,
+   "GOE": 7.239617716548494e-21,
+   "IYER": 6.372627528003472e-21,
+   "JERI": 7.536801890571138e-21,
+   "KAER": 6.2598467991810426e-21,
+   "KAR": 5.756315267909387e-21,
+   "KARR": 7.619336998220428e-21,
+   "KAUR": 7.173972754170305e-21,
+   "KAY": 7.827714896711415e-21,
+   "KAYA": 3.9191153585395334e-21,
+   "KAYE": 5.339081777087545e-21,
+   "KAYS": 5.3805518232487576e-21,
+   "LYEW": 8.433119741926349e-21,
+   "MAYR": 3.89486748467313e-21,
+   "MIR": 4.400139645951753e-21,
+   "SCEE": 3.927769731447062e-21
+  },
+  "V": {
+   "AMIR": 0.0629596661988396,
+   "DAZI": 0.054151133511679904,
+   "EMIG": 0.05612745740618066,
+   "EMIL": 0.06012269246623809,
+   "GIOE": 0.05417857632294548,
+   "GLOE": 0.06445312036134797,
+   "GOE": 0.05150724881787403,
+   "IYER": 0.045338928733518254,
+   "JERI": 0.05362160620460859,
+   "KAER": 0.044536534838045067,
+   "KAR": 0.04095409100132559,
+   "KARR": 0.05420881349819048,
+   "KAUR": 0.05104020876918133,
+   "KAY": 0.05569134651111288,
+   "KAYA": 0.027883081375529587,
+   "KAYE": 0.03798562635742773,
+   "KAYS": 0.03828067066359762,
+   "LYEW": 0.059998581950734764,
+   "MAYR": 0.02771056656584752,
+   "MIR": 0.031305394352435484,
+   "SCEE": 0.027944654093339228
+  },
+  "Z_uniform_prior": 2.116796951880322e-23
+ },
+ "background_narrow": 1.0116738550414227e-21
+}

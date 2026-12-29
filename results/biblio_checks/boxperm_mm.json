@@ -1,0 +1,48 @@
+{
+  "row2_as_written": {
+    "distinct_orders": 181671,
+    "fits_simple": 0,
+    "fits_homophonic_only": 0,
+    "published_key_null_end_row1": {
+      "order_1based": [
+        3,
+        4,
+        5,
+        2,
+        1,
+        6,
+        9,
+        10,
+        11,
+        13,
+        8,
+        7,
+        12
+      ],
+      "fit": null
+    }
+  },
+  "row2_reversed": {
+    "distinct_orders": 230472,
+    "fits_simple": 2,
+    "fits_homophonic_only": 0,
+    "published_key_null_end_row1": {
+      "order_1based": [
+        3,
+        4,
+        5,
+        2,
+        1,
+        6,
+        11,
+        10,
+        9,
+        7,
+        12,
+        13,
+        8
+      ],
+      "fit": "simple"
+    }
+  }
+}

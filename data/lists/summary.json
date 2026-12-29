@@ -1,0 +1,10 @@
+{
+ "short_names_narrow.csv": 15,
+ "short_names_wide.csv": 6640,
+ "dictionary_unigrams.csv.gz": 82586,
+ "bigrams.csv.gz": 239710,
+ "keywords.csv.gz": 65677,
+ "radians_inches_32.csv.gz": 89278,
+ "schools.csv.gz": 7438,
+ "map_places.csv.gz": 9619
+}

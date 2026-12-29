@@ -1,0 +1,107 @@
+{
+ "toy": {
+  "four_cells": {
+   "alphabet": 4,
+   "n": 4,
+   "status": "ok",
+   "A1_not_B0": 500,
+   "B0_not_A1": 936
+  },
+  "support_and_normalisation": {
+   "alphabet": 3,
+   "n": 4,
+   "distributions_checked": 432,
+   "status": "ok"
+  },
+  "R_identity": {
+   "alphabet": 4,
+   "n": 5,
+   "status": "ok"
+  }
+ },
+ "z13": {
+  "conditional_on": "I1, retained reading (circles 5, 7, 9 identical)",
+  "n": 13,
+  "s": 8,
+  "profile": [
+   3,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "repeated_classes": 4,
+  "independent_constraints": 5,
+  "R": 900900,
+  "log2_R": 19.781007450053032,
+  "uniform_string_rate": {
+   "A1": 8.416533573215762e-08,
+   "A0": 2.5387765776263632e-08
+  },
+  "names": {
+   "EDDIERESENDES": {
+    "distinct_letters": 6,
+    "A0": false,
+    "A1": true,
+    "B0": false,
+    "B1": true
+   },
+   "EARLEDESERRES": {
+    "distinct_letters": 6,
+    "A0": false,
+    "A1": true,
+    "B0": false,
+    "B1": true
+   },
+   "MARVINMERRILL": {
+    "distinct_letters": 8,
+    "A0": false,
+    "A1": false,
+    "B0": true,
+    "B1": true
+   }
+  },
+  "variants_if_reading_fails": {
+   "one_circle_differs": {
+    "s": 9,
+    "profile": [
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "repeated_classes": 4,
+    "independent_constraints": 4,
+    "R": 135135,
+    "log2_R": 17.044041855886825
+   },
+   "all_circles_differ": {
+    "s": 10,
+    "profile": [
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "repeated_classes": 3,
+    "independent_constraints": 3,
+    "R": 25740,
+    "log2_R": 14.651724433108065
+   }
+  }
+ }
+}

@@ -1,0 +1,408 @@
+{
+ "profile": [
+  3,
+  2,
+  2,
+  2,
+  1,
+  1,
+  1,
+  1
+ ],
+ "arrangements_R": 900900,
+ "symbols": 8,
+ "independent_equalities": 5,
+ "equality_classes": 4,
+ "z13_status": "verified by image reading in claims.md (I1), with a reservation on positions 5, 7 and 9",
+ "corpora": {
+  "full": {
+   "first": 1219,
+   "last": 88799,
+   "pairs": 18039638,
+   "strings": 18034158,
+   "observed": {
+    "A0": 0,
+    "A1": 2,
+    "B0": 1278999,
+    "B1": 2036500
+   },
+   "observed_strings": {
+    "A0": 0,
+    "A1": 2,
+    "B0": 1278531,
+    "B1": 2035656
+   },
+   "predicted_uniform_strings": {
+    "A0": 0.4578469792761314,
+    "A1": 1.5178509627167767,
+    "B0": 412474.3436298667,
+    "B1": 550054.3234136754
+   },
+   "predicted": {
+    "uniform": {
+     "A0": 0.4579861042325853,
+     "A1": 1.518312188756589,
+     "B0": 412599.68130313605,
+     "B1": 550221.4672133642
+    },
+    "iid": {
+     "A0": 1.5909165218910715,
+     "A1": 23.687640370903686,
+     "B0": 1433256.6945716671,
+     "B1": 2936509.16162164
+    },
+    "positional_pooled": {
+     "A0": 0.9516128974258914,
+     "A1": 14.610350628160434,
+     "B0": 1409847.3187045,
+     "B1": 2813597.239765
+    },
+    "positional_split": {
+     "A0": 0.6851648810691396,
+     "A1": 9.47060085411252,
+     "B0": 1385845.5803454998,
+     "B1": 2678448.7817785
+    },
+    "shuffle": {
+     "A0": 1.4196903096903097,
+     "A1": 8.181991341991342
+    }
+   },
+   "mc_standard_error": {
+    "positional_pooled": {
+     "B0": 2421.025908713161,
+     "B1": 3272.6115815792505
+    },
+    "positional_split": {
+     "B0": 2402.060814216075,
+     "B1": 3207.1856255997404
+    }
+   },
+   "interval": {
+    "A0": [
+     0.0,
+     3.688879454113935
+    ],
+    "A1": [
+     0.24220927854396473,
+     7.224687667723959
+    ],
+    "B0": [
+     1225316.1,
+     1329756.1
+    ],
+    "B1": [
+     1923309.7,
+     2145390.55
+    ]
+   },
+   "ratio": {
+    "B1/A1": {
+     "value": 1018250.0,
+     "low": 281880.6976387357,
+     "high": 8408018.108316787
+    },
+    "B0/A0": {
+     "value": null,
+     "low": 346717.48315701314,
+     "high": null
+    },
+    "B1/B0": 1.592260822721519
+   },
+   "null": {
+    "positional": {
+     "mean": 9.3115,
+     "variance": 16.577756628314155,
+     "low": 3.0,
+     "high": 19.0,
+     "p_at_most_observed": 0.020989505247376312,
+     "reps": 2000
+    },
+    "markov": {
+     "mean": 13.7785,
+     "variance": 23.70729139569785,
+     "low": 6.0,
+     "high": 25.0,
+     "p_at_most_observed": 0.0024987506246876563,
+     "reps": 2000
+    }
+   },
+   "poisson_p_at_most_observed": {
+    "uniform": 0.80423624871801,
+    "iid": 1.574815384298989e-08,
+    "positional_pooled": 5.5255972574642125e-05,
+    "positional_split": 0.004264095231133566,
+    "shuffle": 0.011928092175686496
+   },
+   "equalities": [
+    {
+     "equality": "L1=L12",
+     "alone_observed": 875787,
+     "alone_uniform": 693832.2307692308,
+     "alone_positional": 875787.0,
+     "count_if_dropped": 37
+    },
+    {
+     "equality": "L3=L11",
+     "alone_observed": 1087714,
+     "alone_uniform": 693832.2307692308,
+     "alone_positional": 1087759.8336283187,
+     "count_if_dropped": 26
+    },
+    {
+     "equality": "L8=L13",
+     "alone_observed": 1147050,
+     "alone_uniform": 693832.2307692308,
+     "alone_positional": 1054909.9133819137,
+     "count_if_dropped": 45
+    },
+    {
+     "equality": "L5=L7",
+     "alone_observed": 506803,
+     "alone_uniform": 693832.2307692308,
+     "alone_positional": 848262.1418957366,
+     "count_if_dropped": 116
+    },
+    {
+     "equality": "L5=L9",
+     "alone_observed": 1166154,
+     "alone_uniform": 693832.2307692308,
+     "alone_positional": 1189685.1575834826,
+     "count_if_dropped": 83
+    }
+   ],
+   "names_direct": [
+    "EDDIE RESENDES",
+    "EARLE DESERRES"
+   ],
+   "join_direct_homophones": 2
+  },
+  "nonzero": {
+   "first": 1219,
+   "last": 18839,
+   "pairs": 3728509,
+   "strings": 3727636,
+   "observed": {
+    "A0": 0,
+    "A1": 0,
+    "B0": 269564,
+    "B1": 431553
+   },
+   "observed_strings": {
+    "A0": 0,
+    "A1": 0,
+    "B0": 269485,
+    "B1": 431417
+   },
+   "predicted_uniform_strings": {
+    "A0": 0.09463634966716833,
+    "A1": 0.3137377354272772,
+    "B0": 85257.88741515194,
+    "B1": 113695.48264534776
+   },
+   "predicted": {
+    "uniform": {
+     "A0": 0.09465851318669101,
+     "A1": 0.31381121176537136,
+     "B0": 85277.85452988993,
+     "B1": 113722.10975066313
+    },
+    "iid": {
+     "A0": 0.3361367433856238,
+     "A1": 5.190734020447746,
+     "B0": 302825.59211610846,
+     "B1": 627996.2277920252
+    },
+    "positional_pooled": {
+     "A0": 0.18072119105574788,
+     "A1": 2.8882004084552926,
+     "B0": 296736.18514675,
+     "B1": 597684.65333625
+    },
+    "positional_split": {
+     "A0": 0.13245726248758818,
+     "A1": 1.932788169279183,
+     "B0": 293542.71718825,
+     "B1": 568824.12942175
+    },
+    "shuffle": {
+     "A0": 0.2992163392163392,
+     "A1": 1.7617848817848818
+    }
+   },
+   "mc_standard_error": {
+    "positional_pooled": {
+     "B0": 504.5619816657507,
+     "B1": 683.9674086337036
+    },
+    "positional_split": {
+     "B0": 502.0730365461244,
+     "B1": 670.318020747195
+    }
+   },
+   "interval": {
+    "A0": [
+     0.0,
+     3.688879454113935
+    ],
+    "A1": [
+     0.0,
+     3.688879454113935
+    ],
+    "B0": [
+     256660.05,
+     280946.775
+    ],
+    "B1": [
+     405308.675,
+     458092.05
+    ]
+   },
+   "ratio": {
+    "B1/A1": {
+     "value": null,
+     "low": 116987.55824583012,
+     "high": null
+    },
+    "B0/A0": {
+     "value": null,
+     "low": 73074.76521071329,
+     "high": null
+    },
+    "B1/B0": 1.6009296493597067
+   },
+   "null": {
+    "positional": {
+     "mean": 1.9455,
+     "variance": 2.5788191595797896,
+     "low": 0.0,
+     "high": 6.0,
+     "p_at_most_observed": 0.18990504747626186,
+     "reps": 2000
+    },
+    "markov": {
+     "mean": 2.8405,
+     "variance": 3.8689942471235614,
+     "low": 0.0,
+     "high": 7.0,
+     "p_at_most_observed": 0.0864567716141929,
+     "reps": 2000
+    }
+   },
+   "poisson_p_at_most_observed": {
+    "uniform": 0.7306569545761464,
+    "iid": 0.0055679183486753445,
+    "positional_pooled": 0.05567631714040151,
+    "positional_split": 0.14474406439461648,
+    "shuffle": 0.17173805796697422
+   },
+   "equalities": [
+    {
+     "equality": "L1=L12",
+     "alone_observed": 185168,
+     "alone_uniform": 143404.1923076923,
+     "alone_positional": 185168.0,
+     "count_if_dropped": 3
+    },
+    {
+     "equality": "L3=L11",
+     "alone_observed": 228833,
+     "alone_uniform": 143404.1923076923,
+     "alone_positional": 228857.0612244898,
+     "count_if_dropped": 0
+    },
+    {
+     "equality": "L8=L13",
+     "alone_observed": 228912,
+     "alone_uniform": 143404.1923076923,
+     "alone_positional": 201964.29107311336,
+     "count_if_dropped": 8
+    },
+    {
+     "equality": "L5=L7",
+     "alone_observed": 99526,
+     "alone_uniform": 143404.1923076923,
+     "alone_positional": 176253.08665362687,
+     "count_if_dropped": 23
+    },
+    {
+     "equality": "L5=L9",
+     "alone_observed": 244635,
+     "alone_uniform": 143404.1923076923,
+     "alone_positional": 249740.79410695206,
+     "count_if_dropped": 13
+    }
+   ],
+   "names_direct": [],
+   "join_direct_homophones": 0
+  }
+ },
+ "annex": {
+  "middle_initial_direct": 49,
+  "top_first": 300,
+  "top_last": 2000,
+  "top_profile_b": 6246
+ },
+ "readings": {
+  "reading used": {
+   "symbols": 8,
+   "counts": {
+    "A0": 0,
+    "A1": 2,
+    "B0": 1278999,
+    "B1": 2036500
+   }
+  },
+  "position 5 differs": {
+   "symbols": 9,
+   "counts": {
+    "A0": 6,
+    "A1": 99,
+    "B0": 1877927,
+    "B1": 4675970
+   }
+  },
+  "position 7 differs": {
+   "symbols": 9,
+   "counts": {
+    "A0": 15,
+    "A1": 116,
+    "B0": 1877927,
+    "B1": 4675970
+   }
+  },
+  "position 9 differs": {
+   "symbols": 9,
+   "counts": {
+    "A0": 2,
+    "A1": 83,
+    "B0": 1877927,
+    "B1": 4675970
+   }
+  },
+  "positions 5, 7 and 9 all differ": {
+   "symbols": 10,
+   "counts": {
+    "A0": 113,
+    "A1": 3225,
+    "B0": 3469374,
+    "B1": 12090030
+   }
+  }
+ },
+ "marvin_merrill": {
+  "profile": [
+   3,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "direct": false,
+  "equalities_met": 0,
+  "transposition": true
+ }
+}

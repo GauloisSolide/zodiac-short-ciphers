@@ -1,0 +1,144 @@
+{
+ "Baber Z13 narrow: balance": {
+  "independent": -10.950191328304761,
+  "script": -10.950191328304761
+ },
+ "Baber Z13 wide: balance": {
+  "independent": -22.312623343288884,
+  "script": -22.312623343288887
+ },
+ "Ziraoui Z13 narrow: balance": {
+  "independent": 9.640171641582612,
+  "script": 9.640171641582612
+ },
+ "Ziraoui Z13 wide: balance": {
+  "independent": -4.179165992291321,
+  "script": -4.179165992291321
+ },
+ "Baber Z32 narrow: balance": {
+  "independent": 8.64188753578598,
+  "script": 8.64188753578598
+ },
+ "Baber Z32 wide: balance": {
+  "independent": -2.3439220650328316,
+  "script": -2.3439220650328303
+ },
+ "Foxon Z32 narrow: share of random texts, independent pairs": {
+  "independent": 0.20968547426985396,
+  "script": 0.20968547426985407
+ },
+ "Foxon Z32 wide: share of random texts refused": {
+  "independent": 8.65e-05,
+  "script": 7.250000000003087e-05,
+  "texts": 2000000
+ },
+ "Ziraoui Z32 narrow: listed phrases of 20 letters": {
+  "lower": 1685990007.0,
+  "script": 1703023925.0728598,
+  "upper": 1726975222.0
+ },
+ "Ziraoui Z32 wide: listed phrases of 17 letters": {
+  "lower": 25210342.0,
+  "script": 25398244.000054568,
+  "upper": 25695068.0
+ },
+ "Ziraoui Z32 wide: listed phrases of 18 letters": {
+  "lower": 159979690.0,
+  "script": 161357966.0009077,
+  "upper": 163384876.0
+ },
+ "Ziraoui Z32 wide: listed phrases of 19 letters": {
+  "lower": 1015283606.0,
+  "script": 1024722536.0173333,
+  "upper": 1038185686.0
+ },
+ "Ziraoui Z32 wide: listed phrases of 20 letters": {
+  "lower": 6375810648.0,
+  "script": 6440221654.275361,
+  "upper": 6530790794.0
+ },
+ "Ziraoui Z32 wide: listed phrases of 21 letters": {
+  "lower": 40254856406.0,
+  "script": 40838531485.92714,
+  "upper": 41307884748.0
+ },
+ "Ziraoui Z32 wide: listed phrases of 22 letters": {
+  "lower": 255815373720.0,
+  "script": 259765889691.74307,
+  "upper": 262972981566.0
+ },
+ "Ziraoui Z32 wide: listed phrases of 23 letters": {
+  "lower": 1634151627872.0,
+  "script": 1660720797264.87,
+  "upper": 1682689697238.0
+ },
+ "Ziraoui Z32 wide: listed phrases of 24 letters": {
+  "lower": 10443485965684.0,
+  "script": 10621794300943.814,
+  "upper": 10771762136016.0
+ },
+ "Ziraoui Z32 wide: listed phrases of 25 letters": {
+  "lower": 67235606859134.0,
+  "script": 68206171563282.35,
+  "upper": 69467462579254.0
+ },
+ "Baber Z13 narrow: admissible": {
+  "independent": 12524,
+  "script": 12524.0,
+  "distinct_strings": 12518
+ },
+ "Baber Z13 narrow: V": {
+  "independent": 0.00013467106592148677,
+  "script": 0.0001346710640715093
+ },
+ "Baber Z13 wide: readings in the list": {
+  "independent": 3779206177,
+  "script": 3779206177.0
+ },
+ "Baber Z13 wide, first+last: share admissible": {
+  "independent": 0.0055875,
+  "script": 0.005653383953713484,
+  "readings_drawn": 400000
+ },
+ "Baber Z13 wide, first+middle+last: share admissible": {
+  "independent": 0.00486,
+  "script": 0.004821224502898181,
+  "readings_drawn": 400000
+ },
+ "Baber Z13 wide, first+initial+last: share admissible": {
+  "independent": 0.0045725,
+  "script": 0.004553478573783446,
+  "readings_drawn": 400000
+ },
+ "Baber Z13 wide, initial+middle+last: share admissible": {
+  "independent": 0.00478,
+  "script": 0.004734004909517358,
+  "readings_drawn": 400000
+ },
+ "S7": {
+  "narrow": true,
+  "wide": true,
+  "narrow, per entry": true,
+  "wide, per entry": true
+ },
+ "per entry, Foxon Z32 narrow": {
+  "independent": 2.253701171100396,
+  "script": 2.2537011711003956
+ },
+ "per entry, Foxon Z32 wide": {
+  "independent": 0.00012479851865062946,
+  "script": 0.00010459918223304498
+ },
+ "per entry, Z13: Ziraoui minus Baber": {
+  "narrow": 0.3925865128487551,
+  "wide": -0.9850112046461454
+ },
+ "per entry, Ziraoui Z32 narrow: log2 of the list, before and after the condition": [
+  50.36984156875444,
+  50.36984156875444
+ ],
+ "per entry, Ziraoui Z32 wide: log2 of the list, before and after the condition": [
+  63.93320155171331,
+  63.93320155171334
+ ]
+}

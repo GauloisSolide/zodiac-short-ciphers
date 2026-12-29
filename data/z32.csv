@@ -1,0 +1,33 @@
+pos,line,symbol_id,glyph,description,confidence,alternative_readings
+1,1,C,C,Latin capital C,high,
+2,1,TRI,△,empty triangle,high,
+3,1,J,J,Latin capital J with top bar,high,
+4,1,BAR,I,single vertical stroke,high,"letter I without serifs or plain bar; occurs once either way"
+5,1,SQ_FULL,■,filled square,high,
+6,1,O,O,empty circle,high,
+7,1,K_REV,ꓘ,mirrored K,high,
+8,1,ANCHOR,⚓,vertical stroke with two arms curling up,medium,"inverted T; hooked inverted T as in Z13 position 10"
+9,1,A,A,Latin capital A,high,
+10,1,M,M,Latin capital M,high,
+11,1,F_REV,ꟻ,mirrored F,high,
+12,1,TRI_FULL,▲,filled triangle,high,
+13,1,OMEGA,Ω,Greek capital omega,high,
+14,1,O,O,empty circle,high,
+15,1,R,R,Latin capital R,high,
+16,1,T,T,Latin capital T,high,
+17,1,G,G,Latin capital G,high,
+18,2,X,X,Latin capital X,high,
+19,2,CIRC_DOT,⊙,circle with central dot,high,
+20,2,F,F,Latin capital F,high,
+21,2,D,D,Latin capital D,high,
+22,2,V,V,Latin capital V,high,
+23,2,TAU,τ,T whose stem curls to the right,medium,"hooked T; distinct from the straight T at position 16"
+24,2,SQ_HALF,◪,square with lower right half filled,high,"looks almost full on bitonal copies; white corner is clear on the colour scan"
+25,2,H,H,Latin capital H,high,
+26,2,C,C,Latin capital C,high,
+27,2,E,E,Latin capital E,high,
+28,2,L,L,Latin capital L,high,
+29,2,CROSSHAIR,⌖,circle with a cross whose arms extend outside,high,
+30,2,P,P,Latin capital P,high,
+31,2,W,W,Latin capital W,high,
+32,2,TRI,△,empty triangle,high,

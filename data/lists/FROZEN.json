@@ -1,0 +1,8 @@
+{
+ "frozen_on": "2026-12-29",
+ "frozen_by": "Raph, on a decision card, before any count",
+ "geomagnetic_epoch": 1970.0,
+ "sensitivity_epochs": [1960.0, 1965.0],
+ "published_place_admitted": "the point published by Ziraoui counts as a convincing place",
+ "sha256_of_SHA256SUMS": "50f46b2c5ee36527b962ebdec3833a294139b73a7c70648ffef6fd2ced8eab25"
+}

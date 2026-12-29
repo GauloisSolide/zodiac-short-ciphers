@@ -1,0 +1,15 @@
+{
+ "direct count: scan equals join": true,
+ "every listed name has an explicit key": true,
+ "merged profiles: closure equals assignment": true,
+ "transposition, no homophones: second method": true,
+ "transposition, homophones: second method": true,
+ "cells are nested": true,
+ "variant code reproduces the main counts": true,
+ "transcription matches register entry I1": true,
+ "simulated mean equals closed form (full)": true,
+ "simulated mean equals closed form (nonzero)": true,
+ "shuffle rate (3, 2, 2, 2, 1, 1, 1, 1)": true,
+ "shuffle rate (5, 3, 2, 1, 1, 1)": true,
+ "B0 over R equals shuffle prediction for A0": true
+}

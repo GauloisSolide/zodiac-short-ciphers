@@ -1,0 +1,20 @@
+{
+ "narrow": {
+  "keys": 400000,
+  "z13_hits_second_code": 30,
+  "z13_hits_script": 30,
+  "joint_second_code": 0,
+  "joint_script": 0,
+  "same_keys_one_by_one": true,
+  "found_but_not_a_script_hit": 0
+ },
+ "wide": {
+  "keys": 1500,
+  "z13_hits_second_code": 299,
+  "z13_hits_script": 299,
+  "joint_second_code": 276,
+  "joint_script": 276,
+  "same_keys_one_by_one": true,
+  "found_but_not_a_script_hit": 0
+ }
+}

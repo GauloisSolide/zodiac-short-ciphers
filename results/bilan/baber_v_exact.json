@@ -1,0 +1,24 @@
+{
+ "narrow": {
+  "transpositions": 5040,
+  "t_claimed": 2,
+  "readings": 18039638,
+  "admissible_readings": 12524,
+  "sum_t_readings": 14851,
+  "admissible_strings": 12518,
+  "sum_t_strings": 14844,
+  "V_uniform_on_readings": 0.00013467106592148677,
+  "V_uniform_on_strings": 0.00013473457289140393
+ },
+ "wide": {
+  "transpositions": 104800,
+  "t_claimed": 2,
+  "readings": 3779206177,
+  "admissible_readings": 18060546,
+  "sum_t_readings": 34590449,
+  "admissible_strings": 17958528,
+  "sum_t_strings": 34391547,
+  "V_uniform_on_readings": 5.7819428709930885e-08,
+  "V_uniform_on_strings": 5.8153824833759295e-08
+ }
+}

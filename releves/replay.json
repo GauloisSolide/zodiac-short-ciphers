@@ -1,0 +1,658 @@
+{
+ "ziraoui_z13": {
+  "conflicts_with_our_transcription": {},
+  "homophones_in_step_1": {
+   "A": [
+    "CROSSHAIR",
+    "K"
+   ]
+  },
+  "digits": [
+   4,
+   8,
+   5,
+   1,
+   4,
+   1,
+   4,
+   5,
+   4,
+   1,
+   5,
+   4,
+   5
+  ],
+  "gaps": [
+   4,
+   3,
+   4,
+   3,
+   3,
+   3,
+   1,
+   1,
+   3,
+   4,
+   1,
+   1
+  ],
+  "six_assignments_XYZ": {
+   "314": "UAMW",
+   "341": "KAYR",
+   "134": "XNBS",
+   "431": "DNZI",
+   "413": "G_OE",
+   "143": "Q_CJ"
+  }
+ },
+ "ziraoui_z32": {
+  "length": 32,
+  "conflicts_with_our_transcription": {},
+  "homophones_in_step_1": {
+   "N": [
+    "D",
+    "TRI"
+   ],
+   "T": [
+    "G",
+    "SQ_FULL",
+    "SQ_HALF"
+   ],
+   "A": [
+    "CROSSHAIR",
+    "O"
+   ],
+   "I": [
+    "H",
+    "K_REV",
+    "P"
+   ],
+   "D": [
+    "A",
+    "CIRC_DOT"
+   ],
+   "O": [
+    "M",
+    "R",
+    "V"
+   ],
+   "P": [
+    "TAU",
+    "TRI_FULL"
+   ],
+   "R": [
+    "E",
+    "T",
+    "X"
+   ]
+  },
+  "coordinates_digits": "4560958719",
+  "symbols_left_unread": [
+   [
+    8,
+    "ANCHOR"
+   ],
+   [
+    13,
+    "OMEGA"
+   ]
+  ],
+  "letters_left": 20,
+  "anagram_matches_LABORDAYFIND_NORT_WEST": true,
+  "symbols_read_both_as_digit_and_letter": [
+   "C"
+  ],
+  "phrase_counts_by_words_sum": 3762
+ },
+ "baber_z13": {
+  "profile_cipher": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   3
+  ],
+  "profile_MARVINMERRILL": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   3
+  ],
+  "keyword_lengths": {
+   "ELIZABETH": 9,
+   "LIZABETH": 8,
+   "CHERIJO": 7
+  },
+  "grid_columns": 7,
+  "notebook_order_row2_reversed": {
+   "path_positions": [
+    3,
+    4,
+    5,
+    2,
+    1,
+    6,
+    11,
+    10,
+    9,
+    7,
+    12,
+    13,
+    8
+   ],
+   "null_at_plain_cell": 4,
+   "conflicts": {},
+   "homophones": {}
+  },
+  "same_key_row2_not_reversed": {
+   "path_positions": [
+    3,
+    4,
+    5,
+    2,
+    1,
+    6,
+    9,
+    10,
+    11,
+    13,
+    8,
+    7,
+    12
+   ],
+   "null_at_plain_cell": 4,
+   "conflicts": {
+    "N": [
+     [
+      1,
+      "M"
+     ],
+     [
+      9,
+      "R"
+     ]
+    ],
+    "CIRC8": [
+     [
+      3,
+      "R"
+     ],
+     [
+      7,
+      "M"
+     ],
+     [
+      12,
+      "L"
+     ]
+    ],
+    "A": [
+     [
+      5,
+      "I"
+     ],
+     [
+      13,
+      "L"
+     ]
+    ],
+    "M": [
+     [
+      10,
+      "R"
+     ],
+     [
+      11,
+      "I"
+     ]
+    ]
+   },
+   "homophones": {
+    "M": [
+     "CIRC8",
+     "N"
+    ],
+    "R": [
+     "CIRC8",
+     "M",
+     "N"
+    ],
+    "I": [
+     "A",
+     "M"
+    ],
+    "L": [
+     "A",
+     "CIRC8"
+    ]
+   }
+  },
+  "key_from_ELIZABETH_last_E": [
+   6,
+   5,
+   1,
+   2,
+   3,
+   7,
+   4
+  ],
+  "key_matches_published": true
+ },
+ "baber_z32": {
+  "text": "ESTIMATEFOURRADIANANDTHREEINCHES",
+  "length": 32,
+  "conflicts_direct_reading": {},
+  "homophones": {
+   "E": [
+    "ANCHOR",
+    "C",
+    "H",
+    "W"
+   ],
+   "T": [
+    "J",
+    "K_REV",
+    "V"
+   ],
+   "I": [
+    "BAR",
+    "E",
+    "T"
+   ],
+   "A": [
+    "CIRC_DOT",
+    "G",
+    "O"
+   ],
+   "R": [
+    "OMEGA",
+    "SQ_HALF",
+    "TRI_FULL"
+   ],
+   "D": [
+    "D",
+    "R"
+   ],
+   "N": [
+    "F",
+    "L",
+    "X"
+   ],
+   "H": [
+    "P",
+    "TAU"
+   ]
+  }
+ },
+ "earlier_solution_quoted_with_baber": {
+  "text": "ESTIMATEFOURRADIANSANDFIVEINCHES",
+  "length": 32,
+  "conflicts_direct_reading": {},
+  "homophones": {
+   "E": [
+    "ANCHOR",
+    "C",
+    "W"
+   ],
+   "S": [
+    "CIRC_DOT",
+    "TRI"
+   ],
+   "T": [
+    "J",
+    "K_REV"
+   ],
+   "I": [
+    "BAR",
+    "E",
+    "SQ_HALF",
+    "T"
+   ],
+   "A": [
+    "F",
+    "G",
+    "O"
+   ],
+   "F": [
+    "A",
+    "TAU"
+   ],
+   "R": [
+    "OMEGA",
+    "TRI_FULL"
+   ],
+   "D": [
+    "R",
+    "V"
+   ],
+   "N": [
+    "D",
+    "L",
+    "X"
+   ]
+  }
+ },
+ "foxon_z32": {
+  "text": "TWELVEINCHESALONGTHETHREERADIANS",
+  "length": 32,
+  "path_positions": [
+   1,
+   18,
+   5,
+   22,
+   9,
+   26,
+   13,
+   30,
+   17,
+   4,
+   21,
+   8,
+   25,
+   12,
+   29,
+   16,
+   3,
+   20,
+   7,
+   24,
+   11,
+   28,
+   15,
+   32,
+   2,
+   19,
+   6,
+   23,
+   10,
+   27,
+   14,
+   31
+  ],
+  "path_is_permutation": true,
+  "conflicts_after_path": {
+   "C": [
+    [
+     1,
+     1,
+     "T"
+    ],
+    [
+     26,
+     6,
+     "E"
+    ]
+   ],
+   "O": [
+    [
+     6,
+     27,
+     "A"
+    ],
+    [
+     14,
+     31,
+     "N"
+    ]
+   ]
+  },
+  "conflicts_direct_reading": {
+   "C": [
+    [
+     1,
+     "T"
+    ],
+    [
+     26,
+     "R"
+    ]
+   ],
+   "TRI": [
+    [
+     2,
+     "W"
+    ],
+    [
+     32,
+     "S"
+    ]
+   ],
+   "O": [
+    [
+     6,
+     "E"
+    ],
+    [
+     14,
+     "L"
+    ]
+   ]
+  },
+  "homophones": {
+   "T": [
+    "C",
+    "F",
+    "F_REV"
+   ],
+   "E": [
+    "C",
+    "D",
+    "SQ_FULL",
+    "SQ_HALF",
+    "TRI"
+   ],
+   "L": [
+    "TRI_FULL",
+    "V"
+   ],
+   "I": [
+    "M",
+    "OMEGA"
+   ],
+   "N": [
+    "O",
+    "P",
+    "T"
+   ],
+   "H": [
+    "BAR",
+    "K_REV",
+    "L"
+   ],
+   "S": [
+    "ANCHOR",
+    "W"
+   ],
+   "A": [
+    "E",
+    "H",
+    "O"
+   ],
+   "R": [
+    "CIRC_DOT",
+    "R"
+   ]
+  },
+  "both_published_plaintexts": {
+   "TWELVEINCHESALONGTHETHREERADIANS": {
+    "length": 32,
+    "conflicts_direct_reading": {
+     "C": [
+      [
+       1,
+       "T"
+      ],
+      [
+       26,
+       "R"
+      ]
+     ],
+     "TRI": [
+      [
+       2,
+       "W"
+      ],
+      [
+       32,
+       "S"
+      ]
+     ],
+     "O": [
+      [
+       6,
+       "E"
+      ],
+      [
+       14,
+       "L"
+      ]
+     ]
+    },
+    "conflicts_after_path": {
+     "C": [
+      [
+       1,
+       "T"
+      ],
+      [
+       6,
+       "E"
+      ]
+     ],
+     "O": [
+      [
+       27,
+       "A"
+      ],
+      [
+       31,
+       "N"
+      ]
+     ]
+    }
+   },
+   "THREERADIANSANDTWELVEINCHESALONG": {
+    "length": 32,
+    "conflicts_direct_reading": {
+     "C": [
+      [
+       1,
+       "T"
+      ],
+      [
+       26,
+       "E"
+      ]
+     ],
+     "TRI": [
+      [
+       2,
+       "H"
+      ],
+      [
+       32,
+       "G"
+      ]
+     ],
+     "O": [
+      [
+       6,
+       "R"
+      ],
+      [
+       14,
+       "N"
+      ]
+     ]
+    },
+    "conflicts_after_path": {
+     "C": [
+      [
+       1,
+       "T"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "TRI": [
+      [
+       24,
+       "C"
+      ],
+      [
+       25,
+       "H"
+      ]
+     ],
+     "O": [
+      [
+       27,
+       "S"
+      ],
+      [
+       31,
+       "N"
+      ]
+     ]
+    }
+   }
+  },
+  "figure_1": {
+   "A_same_equalities_as_our_transcription": true,
+   "C_equals_A_read_along_our_path": true,
+   "D_conflicts_along_path": {},
+   "D_cells_changed_from_plaintext": [
+    [
+     6,
+     "E",
+     "T"
+    ],
+    [
+     31,
+     "N",
+     "A"
+    ]
+   ]
+  }
+ },
+ "grinell_z32_quoted_by_foxon": {
+  "RADIANSAND5INCHESALONGTHERADIANS": {
+   "length": 32,
+   "conflicts_direct_reading": {
+    "TRI": [
+     [
+      2,
+      "A"
+     ],
+     [
+      32,
+      "S"
+     ]
+    ],
+    "O": [
+     [
+      6,
+      "N"
+     ],
+     [
+      14,
+      "C"
+     ]
+    ]
+   }
+  },
+  "ESTIMATEFOURRADIANSANDFIVEINCHES": {
+   "length": 32,
+   "conflicts_direct_reading": {}
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "written": "2026-12-29",
+  "status": "frozen by Raph on 2026-12-29, before any count; any later change needs a date and a reason, never a result",
+  "meaning": {
+    "narrow": "method as published; its own key parameters stay free; options the author says he tried are included",
+    "wide": "narrow, plus variants of the same type for each choice of method"
+  },
+  "claims": {
+    "ziraoui_z13": {
+      "model": "F",
+      "steps": {
+        "key": {"narrow": ["z340"], "wide": ["z340", "z408"]},
+        "letter_to_digit": {"narrow": ["rank_unit"], "wide": ["rank_unit", "reversed_rank_unit", "digit_sum"]},
+        "dial_CIRC8": {"narrow": [4], "wide": [4]},
+        "dial_HOOK_T": {"narrow": [1, 6], "wide": [1, 6, "as_PERP_in_key"]},
+        "differences": {"narrow": ["none", "absolute"], "wide": ["none", "absolute", "next_minus_previous_mod_10", "previous_minus_next_mod_10"]},
+        "gate": {"narrow": "length multiple of 3 and exactly 3 distinct digits", "wide": "same"},
+        "trifid_assignment": {"narrow": "all 6", "wide": "all 6"},
+        "trifid_grouping": {"narrow": ["consecutive"], "wide": ["consecutive", "columns"]},
+        "final_reading": {
+          "narrow": ["as_is", "drop_last_letter", "last_group_one_trit_changed_as_published", "last_group_shifted_as_published"],
+          "wide": ["as_is", "drop_any_one_letter", "change_any_one_letter"]
+        }
+      },
+      "plaintexts": {"narrow": "surnames and aliases of suspects, 3 or 4 letters, list closed before counting", "wide": "all first names, surnames and aliases of 3 or 4 letters"},
+      "published_path": {"key": "z340", "letter_to_digit": "rank_unit", "dial_CIRC8": 4, "dial_HOOK_T": 1, "differences": "absolute", "trifid_assignment_XYZ": [3, 4, 1], "trifid_grouping": "consecutive", "result": "KAYR", "readings": {"drop_last_letter": "KAY", "last_group_one_trit_changed_as_published": "KAY_", "last_group_shifted_as_published": "KAYE"}}
+    },
+    "ziraoui_z32": {
+      "model": "F",
+      "steps": {
+        "key": {"narrow": ["z340"], "wide": ["z340", "z408"]},
+        "unresolved_symbols": {"narrow": ["null"], "wide": ["null", "dial_digit"]},
+        "triangle_confusion": {"narrow": ["none", "TRI_FULL_to_TRI_DOT"], "wide": "each triangle kept or read as one of the two other triangles of the key"},
+        "letter_to_digit": {"narrow": ["rank_unit"], "wide": ["rank_unit", "reversed_rank_unit", "digit_sum"]},
+        "window_length": {"narrow": [10], "wide": [6, 8, 10]},
+        "window_start": {"narrow": "any, nulls skipped", "wide": "any, nulls skipped or not"},
+        "window_direction": {"narrow": ["forward", "backward"], "wide": ["forward", "backward"]},
+        "coordinate_order": {"narrow": ["lat_lon", "lon_lat"], "wide": ["lat_lon", "lon_lat"]},
+        "gate": {"narrow": "latitude 44 +/- 3 and longitude 60 +/- 3, geomagnetic", "wide": "whole map area, geomagnetic or geographic"},
+        "remaining_letters": {"narrow": "free anagram", "wide": "free anagram"}
+      },
+      "plaintexts": {"narrow": "phrase + NORTH + WEST, one missing letter allowed; place within 800 m of a school", "wide": "any phrase with two compass words; any place of the gate"},
+      "published_path": {"key": "z340", "unresolved_symbols": "null", "triangle_confusion": "TRI_FULL_to_TRI_DOT", "letter_to_digit": "rank_unit", "window_length": 10, "window_start_nulls_skipped": 19, "window_direction": "forward", "coordinate_order": "lat_lon", "digits": "4560958719", "text": "LABORDAYFINDNORTWEST"}
+    },
+    "baber_z13": {
+      "model": "C",
+      "h": 0, "q": 0, "e": 0,
+      "transpositions": {
+        "narrow": "2 x 7 grid, added null in the last cell of row 1, row 2 reversed, all 7! column orders",
+        "wide": "same grid, added null in any of the 14 cells, row 2 reversed or not, all 7! column orders"
+      },
+      "variants": ["column orders restricted to those given by a declared word list, with the notebook's keyword rules"],
+      "plaintexts": {"narrow": "first name + surname, 13 letters", "wide": "the four name formats of podcast chapter 10, p. 5, 13 letters"},
+      "published_path": {"column_labels": [6, 5, 1, 2, 3, 7, 4], "null_cell": 7, "row_2_reversed": true, "text": "MARVINMERRILL"}
+    },
+    "baber_z32": {
+      "model": "C",
+      "h": 1, "q": 0, "e": 0,
+      "transpositions": {"narrow": ["identity"], "wide": ["identity"]},
+      "plaintexts": {"narrow": "ESTIMATE + number + RADIAN(S) + AND + number + INCHES, 32 letters", "wide": "any phrase giving one angle in radians and one length in inches, 32 letters"},
+      "published_path": {"text": "ESTIMATEFOURRADIANANDTHREEINCHES"}
+    },
+    "foxon_z32": {
+      "model": "C",
+      "h": 1, "q": 0, "e": 2,
+      "transpositions": {
+        "narrow": ["identity", "published path"],
+        "wide": "identity; row 2 shifted by 0 to 16, start in any of the 4 corners, either direction"
+      },
+      "plaintexts": {"narrow": "number + INCHES ALONG THE + number + RADIANS; number + RADIANS AND + number + INCHES ALONG; 32 letters", "wide": "same as baber_z32 wide, plus place names of the map, 32 letters"},
+      "published_path": {"row_2_shift": 2, "step": [1, 2], "text": "TWELVEINCHESALONGTHETHREERADIANS"}
+    }
+  }
+}

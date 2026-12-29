@@ -1,0 +1,215 @@
+{
+ "claims": {
+  "baber": {
+   "narrow": {
+    "transpositions": 1,
+    "texts": 44,
+    "admissible": 9,
+    "P_uniform_text_admissible": 5.689576695493855e-05,
+    "P_standard_error": 0.0,
+    "Lambda_bits": 136.31275182609167,
+    "expected_uniform": 0.0025034137460172965,
+    "balance_bits": 8.64188753578598,
+    "expected_shuffled_letters": 0.019823788546255508,
+    "shuffle_rate": 0.0045,
+    "shuffle_rate_note": "all paths",
+    "target_admissible": true,
+    "admissible_texts": [
+     "ESTIMATEFIVERADIANANDTHREEINCHES",
+     "ESTIMATEFIVERADIANSANDFIVEINCHES",
+     "ESTIMATEFIVERADIANSANDNINEINCHES",
+     "ESTIMATEFOURRADIANANDTHREEINCHES",
+     "ESTIMATEFOURRADIANSANDFIVEINCHES",
+     "ESTIMATEFOURRADIANSANDNINEINCHES",
+     "ESTIMATEZERORADIANANDTHREEINCHES",
+     "ESTIMATEZERORADIANSANDFIVEINCHES",
+     "ESTIMATEZERORADIANSANDNINEINCHES"
+    ]
+   },
+   "wide": {
+    "transpositions": 1,
+    "texts": 89230,
+    "admissible": 44,
+    "P_uniform_text_admissible": 5.689576695493855e-05,
+    "P_standard_error": 0.0,
+    "Lambda_bits": 136.31275182609167,
+    "expected_uniform": 5.076809285389167,
+    "balance_bits": -2.3439220650328303,
+    "expected_shuffled_letters": 22.4,
+    "shuffle_rate": 0.7345,
+    "shuffle_rate_note": "all paths",
+    "target_admissible": true
+   }
+  },
+  "foxon": {
+   "narrow": {
+    "transpositions": 2,
+    "texts": 4,
+    "admissible": 2,
+    "P_uniform_text_admissible": 0.20968547426985407,
+    "P_standard_error": 0.0,
+    "Lambda_bits": 148.16036980941453,
+    "expected_uniform": 0.8387418970794163,
+    "balance_bits": 0.2537011711003955,
+    "expected_shuffled_letters": 1.3816,
+    "shuffle_rate": 0.6885,
+    "shuffle_rate_note": "all paths",
+    "target_admissible": true,
+    "admissible_texts": [
+     "ELEVENINCHESALONGTHETHREERADIANS",
+     "TWELVEINCHESALONGTHETHREERADIANS"
+    ]
+   },
+   "wide": {
+    "transpositions": 137,
+    "texts": 89393,
+    "admissible": 89393,
+    "P_uniform_text_admissible": 0.9999275,
+    "P_standard_error": 1.3462423978432606e-05,
+    "Lambda_bits": 150.4139663813327,
+    "expected_uniform": 89386.5190075,
+    "balance_bits": -16.44776964465415,
+    "expected_shuffled_letters": 89393.0,
+    "shuffle_rate": 1.0,
+    "shuffle_rate_note": "wide: 5 paths drawn per trial, so a lower bound",
+    "target_admissible": true
+   }
+  }
+ },
+ "V_own_model": {
+  "uniform on 1..n": {
+   "baber": {
+    "likelihood": 3.7879085557395364e-05,
+    "Z_uniform_prior": 6.090103982986725e-06,
+    "V": 0.1413585565250764,
+    "best_text": "ESTIMATEFOURRADIANSANDFIVEINCHES",
+    "best_V": 0.19044088963959263
+   },
+   "foxon": {
+    "likelihood": 9.675992780495474e-11,
+    "Z_uniform_prior": 3.882238845812915e-11,
+    "V": 0.6230936042826973,
+    "best_text": "TWELVEINCHESALONGTHETHREERADIANS",
+    "best_V": 0.6230936042826973
+   }
+  },
+  "uniform on 1..5": {
+   "baber": {
+    "likelihood": 6.23173133646483e-06,
+    "Z_uniform_prior": 7.283922977459707e-07,
+    "V": 0.19444227799388675,
+    "best_text": "ESTIMATEFOURRADIANSANDFIVEINCHES",
+    "best_V": 0.4617516650979328
+   },
+   "foxon": {
+    "likelihood": 1.9902850991620743e-11,
+    "Z_uniform_prior": 5.474483143569702e-12,
+    "V": 0.9088917834644592,
+    "best_text": "TWELVEINCHESALONGTHETHREERADIANS",
+    "best_V": 0.9088917834644592
+   }
+  }
+ },
+ "common_model": {
+  "uniform on 1..n": {
+   "texts": 48,
+   "admissible": 46.0,
+   "Z_uniform_prior": 2.472363401952032e-06,
+   "V": {
+    "baber": 0.13870425137051762,
+    "gray": 0.18455335010785742,
+    "foxon": 8.153460885557151e-07,
+    "foxon_second": 0.0
+   },
+   "ratio_to_baber": {
+    "baber": 1.0,
+    "gray": 1.330552944731767,
+    "foxon": 5.878306400123952e-06,
+    "foxon_second": 0.0
+   }
+  },
+  "uniform on 1..5": {
+   "texts": 48,
+   "admissible": 45.0,
+   "Z_uniform_prior": 3.6549922376968446e-07,
+   "V": {
+    "baber": 0.184013603957222,
+    "gray": 0.42116186032700703,
+    "foxon": 1.1344558401945652e-06,
+    "foxon_second": 0.0
+   },
+   "ratio_to_baber": {
+    "baber": 1.0,
+    "gray": 2.288753935958536,
+    "foxon": 6.1650650593110195e-06,
+    "foxon_second": 0.0
+   }
+  }
+ },
+ "V_own_model_wide_estimate": {
+  "baber": {
+   "V": 0.030004593523318725,
+   "relative_standard_error": 0.0,
+   "Z_uniform_prior": 1.4148188761841211e-08,
+   "likelihood": 3.7879085557395364e-05,
+   "sampled": 44
+  },
+  "foxon": {
+   "V": 1.7592225849385008e-05,
+   "relative_standard_error": 0.25015867396423297,
+   "Z_uniform_prior": 8.518720818904143e-10,
+   "likelihood": 1.33967264542812e-09,
+   "sampled": 60
+  }
+ },
+ "foxon_steps_opened_in_turn": [
+  {
+   "step": "direct reading",
+   "Lambda_bits": 136.31275182609167,
+   "P_uniform_text_admissible": 5.689576695493855e-05,
+   "se": 0.0
+  },
+  {
+   "step": "+ published path",
+   "Lambda_bits": 137.31271078388565,
+   "P_uniform_text_admissible": 0.00011378829678143632,
+   "se": 0.0
+  },
+  {
+   "step": "+ one error",
+   "Lambda_bits": 143.55755679963917,
+   "P_uniform_text_admissible": 0.008629458924104827,
+   "se": 0.0
+  },
+  {
+   "step": "+ two errors (narrow)",
+   "Lambda_bits": 148.16036980941453,
+   "P_uniform_text_admissible": 0.20968547426985407,
+   "se": 0.0
+  },
+  {
+   "step": "+ 137 paths (wide)",
+   "Lambda_bits": 150.41395916731645,
+   "P_uniform_text_admissible": 0.9999225,
+   "se": 1.3918871519447313e-05
+  }
+ ],
+ "cipher": {
+  "n": 32,
+  "s": 29,
+  "repeated_pairs_1based": [
+   [
+    1,
+    26
+   ],
+   [
+    2,
+    32
+   ],
+   [
+    6,
+    14
+   ]
+  ]
+ }
+}

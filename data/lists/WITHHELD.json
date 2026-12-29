@@ -1,0 +1,20 @@
+{
+ "files": {
+  "data/lists/short_names_narrow.csv": "withheld: names of persons who were never charged",
+  "data/lists/suspects_sources.csv": "withheld: names of persons who were never charged",
+  "data/lists/suspects_sources.json": "replaced by short_names_sources_public.json, without the names",
+  "data/lists/short_names_wide.csv": "replaced by short_names_wide_public.csv, without the forms found in no census file and without marks"
+ },
+ "short_names_by_length": {
+  "narrow": {
+   "3": 3,
+   "4": 12
+  },
+  "wide": {
+   "3": 973,
+   "4": 5667
+  }
+ },
+ "wide_forms_withheld": 2,
+ "digests": "SHA256SUMS keeps the digest of every withheld file, so a rebuilt file can be compared with ours"
+}

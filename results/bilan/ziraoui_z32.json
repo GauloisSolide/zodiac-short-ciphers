@@ -1,0 +1,573 @@
+{
+ "theta_per_letter": -0.8524976564516843,
+ "settings": {
+  "narrow": {
+   "gated_texts_groups": 6,
+   "phrase_theta_per_letter": -0.8524976564516843,
+   "Lambda_bits_after_condition": 56.99492176071425,
+   "Lambda_bits_before_condition": 61.37098329273509,
+   "share_of_digit_strings_accepted": {
+    "10": 8.54304e-05
+   },
+   "expected_uniform_after_condition": 1.048448928328006e-06,
+   "expected_uniform_before_condition": 2.1770733629399183e-05,
+   "balance_bits_after_condition": 19.863311982226765,
+   "balance_bits_before_condition": 15.487250450205922,
+   "by_format_after_condition": [
+    {
+     "digits": 10,
+     "letters": 20,
+     "decodable": 1.4360879909376e+17,
+     "listed_phrases": 1703023925.0728598,
+     "share_of_digit_strings_accepted": 8.54304e-05
+    }
+   ],
+   "by_format_before_condition": [
+    {
+     "digits": 10,
+     "letters": 20,
+     "decodable": 2.98199447529984e+18,
+     "listed_phrases": 1703023925.0728598,
+     "share_of_digit_strings_accepted": 8.54304e-05
+    }
+   ],
+   "listed_phrases": {
+    "20": 1703023925.0728598
+   },
+   "all_word_sets_by_residue": {
+    "AAEFGIIINNNOPRSTTWYY": 572,
+    "AABDDEFINNOOPRRSTTWY": 17018,
+    "AABDDEFILNNOORRSTTWY": 16440
+   },
+   "coordinates": [
+    {
+     "coordinates": "45221 58084",
+     "letters": "AAEFGIIINNNOPRSTTWYY",
+     "near_school_1970": false,
+     "word_sets_unigram": 0,
+     "word_sets_bigram": 0,
+     "ordered_unigram": 0
+    },
+    {
+     "coordinates": "45261 58084",
+     "letters": "AAEFGIIINNNOPRSTTWYY",
+     "near_school_1970": false,
+     "word_sets_unigram": 0,
+     "word_sets_bigram": 0,
+     "ordered_unigram": 0
+    },
+    {
+     "coordinates": "45609 58719",
+     "letters": "AABDDEFINNOOPRRSTTWY",
+     "near_school_1970": true,
+     "word_sets_unigram": 2,
+     "word_sets_bigram": 5,
+     "ordered_unigram": 48.0
+    },
+    {
+     "coordinates": "45609 58719",
+     "letters": "AABDDEFILNNOORRSTTWY",
+     "near_school_1970": true,
+     "word_sets_unigram": 10,
+     "word_sets_bigram": 18,
+     "ordered_unigram": 78.0
+    },
+    {
+     "coordinates": "46480 59065",
+     "letters": "AAABDEGIINNOOPRRSTWY",
+     "near_school_1970": false,
+     "word_sets_unigram": 0,
+     "word_sets_bigram": 0,
+     "ordered_unigram": 0
+    },
+    {
+     "coordinates": "46480 59065",
+     "letters": "AAABDEGIILNNOORRSTWY",
+     "near_school_1970": false,
+     "word_sets_unigram": 0,
+     "word_sets_bigram": 0,
+     "ordered_unigram": 0
+    }
+   ],
+   "claimed_phrase_found": true,
+   "best_phrases_for_the_claimed_letters": [
+    "AND BY FLORIDA + NORT|WEST",
+    "AND BROADLY IF + NORT|WEST",
+    "ALBANY DID FOR + NORT|WEST",
+    "AND BY FOR LAID + NORT|WEST",
+    "BRAND DAILY OF + NORT|WEST",
+    "AND BODILY FAR + NORT|WEST",
+    "AND OF RABIDLY + NORT|WEST",
+    "BAND DAILY FOR + NORT|WEST",
+    "A BROADLY FIND + NORT|WEST",
+    "DAY FIND LABOR + NORT|WEST"
+   ],
+   "admissible_word_sets_unigram": 12,
+   "admissible_word_sets_bigram": 23,
+   "admissible_ordered_unigram": 126.0,
+   "likelihood_claimed": 1.5606402516423285e-43,
+   "V_claimed_uniform_prior": 0.00704225352112676,
+   "Z_uniform_prior": 1.5232036063602805e-56,
+   "list_size": 1454900151285444.5,
+   "background_sum_over_decodable": 1.2771581120975403e-64
+  },
+  "wide": {
+   "gated_texts_groups": 2783,
+   "phrase_theta_per_letter": -0.8524976564516843,
+   "Lambda_bits_after_condition": 78.17277338967244,
+   "Lambda_bits_before_condition": 87.95924545373101,
+   "share_of_digit_strings_accepted": {
+    "6": 0.00373,
+    "8": 0.00361942,
+    "10": 0.0036086125000000004
+   },
+   "expected_uniform_after_condition": 0.6416145087395497,
+   "expected_uniform_before_condition": 214.07344888050858,
+   "balance_bits_after_condition": 0.6402213292635853,
+   "balance_bits_before_condition": -7.741962061893381,
+   "by_format_after_condition": [
+    {
+     "digits": 6,
+     "letters": 22,
+     "decodable": 8.104773766266782e+19,
+     "listed_phrases": 259765889691.74307,
+     "share_of_digit_strings_accepted": 0.00373
+    },
+    {
+     "digits": 6,
+     "letters": 23,
+     "decodable": 8.336826578555326e+21,
+     "listed_phrases": 1660720797264.87,
+     "share_of_digit_strings_accepted": 0.00373
+    },
+    {
+     "digits": 6,
+     "letters": 24,
+     "decodable": 5.984263134001153e+20,
+     "listed_phrases": 10621794300943.814,
+     "share_of_digit_strings_accepted": 0.00373
+    },
+    {
+     "digits": 6,
+     "letters": 25,
+     "decodable": 3.1417381453506075e+23,
+     "listed_phrases": 68206171563282.35,
+     "share_of_digit_strings_accepted": 0.00373
+    },
+    {
+     "digits": 8,
+     "letters": 19,
+     "decodable": 1.16365365148032e+16,
+     "listed_phrases": 1024722536.0173333,
+     "share_of_digit_strings_accepted": 0.00361942
+    },
+    {
+     "digits": 8,
+     "letters": 20,
+     "decodable": 1.087836653135232e+18,
+     "listed_phrases": 6440221654.275361,
+     "share_of_digit_strings_accepted": 0.00361942
+    },
+    {
+     "digits": 8,
+     "letters": 21,
+     "decodable": 2.0156973278682243e+19,
+     "listed_phrases": 40838531485.92714,
+     "share_of_digit_strings_accepted": 0.00361942
+    },
+    {
+     "digits": 8,
+     "letters": 22,
+     "decodable": 6.455849087495808e+20,
+     "listed_phrases": 259765889691.74307,
+     "share_of_digit_strings_accepted": 0.00361942
+    },
+    {
+     "digits": 8,
+     "letters": 23,
+     "decodable": 5.6102466881260814e+20,
+     "listed_phrases": 1660720797264.87,
+     "share_of_digit_strings_accepted": 0.00361942
+    },
+    {
+     "digits": 8,
+     "letters": 24,
+     "decodable": 1.61575104618031e+22,
+     "listed_phrases": 10621794300943.814,
+     "share_of_digit_strings_accepted": 0.00361942
+    },
+    {
+     "digits": 10,
+     "letters": 17,
+     "decodable": 43966918195200.0,
+     "listed_phrases": 25398244.000054568,
+     "share_of_digit_strings_accepted": 0.0036086125000000004
+    },
+    {
+     "digits": 10,
+     "letters": 18,
+     "decodable": 2550945773376000.0,
+     "listed_phrases": 161357966.0009077,
+     "share_of_digit_strings_accepted": 0.0036086125000000004
+    },
+    {
+     "digits": 10,
+     "letters": 19,
+     "decodable": 1.41919283810304e+17,
+     "listed_phrases": 1024722536.0173333,
+     "share_of_digit_strings_accepted": 0.0036086125000000004
+    },
+    {
+     "digits": 10,
+     "letters": 20,
+     "decodable": 9.1445014717056e+18,
+     "listed_phrases": 6440221654.275361,
+     "share_of_digit_strings_accepted": 0.0036086125000000004
+    },
+    {
+     "digits": 10,
+     "letters": 22,
+     "decodable": 9.756950761958402e+19,
+     "listed_phrases": 259765889691.74307,
+     "share_of_digit_strings_accepted": 0.0036086125000000004
+    }
+   ],
+   "by_format_before_condition": [
+    {
+     "digits": 6,
+     "letters": 21,
+     "decodable": 2.2473214256536253e+20,
+     "listed_phrases": 40838531485.92714,
+     "share_of_digit_strings_accepted": 0.00373
+    },
+    {
+     "digits": 6,
+     "letters": 22,
+     "decodable": 1.7166639355943245e+22,
+     "listed_phrases": 259765889691.74307,
+     "share_of_digit_strings_accepted": 0.00373
+    },
+    {
+     "digits": 6,
+     "letters": 23,
+     "decodable": 6.702000693635416e+23,
+     "listed_phrases": 1660720797264.87,
+     "share_of_digit_strings_accepted": 0.00373
+    },
+    {
+     "digits": 6,
+     "letters": 24,
+     "decodable": 9.14096193718676e+23,
+     "listed_phrases": 10621794300943.814,
+     "share_of_digit_strings_accepted": 0.00373
+    },
+    {
+     "digits": 6,
+     "letters": 25,
+     "decodable": 5.793514746604873e+25,
+     "listed_phrases": 68206171563282.35,
+     "share_of_digit_strings_accepted": 0.00373
+    },
+    {
+     "digits": 6,
+     "letters": 26,
+     "decodable": 2.3196001284577467e+26,
+     "listed_phrases": 436980040285571.8,
+     "share_of_digit_strings_accepted": 0.00373
+    },
+    {
+     "digits": 8,
+     "letters": 19,
+     "decodable": 1.21645100408832e+18,
+     "listed_phrases": 1024722536.0173333,
+     "share_of_digit_strings_accepted": 0.00361942
+    },
+    {
+     "digits": 8,
+     "letters": 20,
+     "decodable": 1.021734367670016e+20,
+     "listed_phrases": 6440221654.275361,
+     "share_of_digit_strings_accepted": 0.00361942
+    },
+    {
+     "digits": 8,
+     "letters": 21,
+     "decodable": 3.858430528592639e+21,
+     "listed_phrases": 40838531485.92714,
+     "share_of_digit_strings_accepted": 0.00361942
+    },
+    {
+     "digits": 8,
+     "letters": 22,
+     "decodable": 2.5172445118314607e+23,
+     "listed_phrases": 259765889691.74307,
+     "share_of_digit_strings_accepted": 0.00361942
+    },
+    {
+     "digits": 8,
+     "letters": 23,
+     "decodable": 3.455911959885665e+23,
+     "listed_phrases": 1660720797264.87,
+     "share_of_digit_strings_accepted": 0.00361942
+    },
+    {
+     "digits": 8,
+     "letters": 24,
+     "decodable": 8.617338912961659e+24,
+     "listed_phrases": 10621794300943.814,
+     "share_of_digit_strings_accepted": 0.00361942
+    },
+    {
+     "digits": 10,
+     "letters": 17,
+     "decodable": 7853282006169600.0,
+     "listed_phrases": 25398244.000054568,
+     "share_of_digit_strings_accepted": 0.0036086125000000004
+    },
+    {
+     "digits": 10,
+     "letters": 18,
+     "decodable": 6.87321493867008e+17,
+     "listed_phrases": 161357966.0009077,
+     "share_of_digit_strings_accepted": 0.0036086125000000004
+    },
+    {
+     "digits": 10,
+     "letters": 19,
+     "decodable": 2.2808456326656e+19,
+     "listed_phrases": 1024722536.0173333,
+     "share_of_digit_strings_accepted": 0.0036086125000000004
+    },
+    {
+     "digits": 10,
+     "letters": 20,
+     "decodable": 1.1839236110935835e+21,
+     "listed_phrases": 6440221654.275361,
+     "share_of_digit_strings_accepted": 0.0036086125000000004
+    },
+    {
+     "digits": 10,
+     "letters": 21,
+     "decodable": 1.703031405723648e+21,
+     "listed_phrases": 40838531485.92714,
+     "share_of_digit_strings_accepted": 0.0036086125000000004
+    },
+    {
+     "digits": 10,
+     "letters": 22,
+     "decodable": 1.4635426142937597e+23,
+     "listed_phrases": 259765889691.74307,
+     "share_of_digit_strings_accepted": 0.0036086125000000004
+    }
+   ],
+   "listed_phrases": {
+    "17": 25398244.000054568,
+    "18": 161357966.0009077,
+    "19": 1024722536.0173333,
+    "20": 6440221654.275361,
+    "21": 40838531485.92714,
+    "22": 259765889691.74307,
+    "23": 1660720797264.87,
+    "24": 10621794300943.814,
+    "25": 68206171563282.35
+   },
+   "residues_with_a_phrase": 42,
+   "residues": 66,
+   "admissible_ordered": 127508.0,
+   "admissible_word_sets": 10670,
+   "admissible_is_lower_bound": false,
+   "examples_of_other_phrases": [
+    "FAIRLY PRODIGALITY + NORT|WEST",
+    "FRAGILITY RAPIDLY + NORT|WEST",
+    "DIOXIDE ENABLING + SOTH|WEST",
+    "AND BY FLORIDA + NORT|WEST",
+    "BELGIAN DIOXIDE + NOTH|WEST",
+    "INFLEXIBLE SAND + SOTH|WEST",
+    "A BY RAILROADING + NORT|WEST",
+    "FOR PAYDAY TRAINING + NORT|WEST",
+    "DAIRYING PROFANITY + NORT|WEST",
+    "BELGIANS DIOXIDE + NOTH|WEST",
+    "DAY FRIDAY PRINTING + NORT|WEST",
+    "AND BELONGED SIX + SOTH|WEST"
+   ]
+  }
+ },
+ "narrow_variants": {
+  "1970": {
+   "accepted_coordinates": [
+    "45609 58719"
+   ],
+   "admissible_word_sets_unigram": 12,
+   "admissible_word_sets_bigram": 23,
+   "admissible_ordered_unigram": 126.0,
+   "expected_uniform_after_condition": 1.048448928328006e-06,
+   "balance_bits_after_condition": 19.863311982226765
+  },
+  "1960": {
+   "accepted_coordinates": [
+    "45609 58719"
+   ],
+   "admissible_word_sets_unigram": 12,
+   "admissible_word_sets_bigram": 23,
+   "admissible_ordered_unigram": 126.0,
+   "expected_uniform_after_condition": 1.1231629906614149e-06,
+   "balance_bits_after_condition": 19.76400126602358
+  },
+  "1965": {
+   "accepted_coordinates": [
+    "45609 58719"
+   ],
+   "admissible_word_sets_unigram": 12,
+   "admissible_word_sets_bigram": 23,
+   "admissible_ordered_unigram": 126.0,
+   "expected_uniform_after_condition": 1.0937996854923231e-06,
+   "balance_bits_after_condition": 19.80222001694121
+  },
+  "1970, published place not admitted": {
+   "accepted_coordinates": [],
+   "admissible_word_sets_unigram": 0,
+   "admissible_word_sets_bigram": 0,
+   "admissible_ordered_unigram": 0,
+   "expected_uniform_after_condition": 1.0484477010729206e-06,
+   "balance_bits_after_condition": 19.863313670965063
+  },
+  "any place": {
+   "accepted_coordinates": [
+    "45221 58084",
+    "45261 58084",
+    "45609 58719",
+    "46480 59065"
+   ],
+   "admissible_word_sets_unigram": 12,
+   "admissible_word_sets_bigram": 23,
+   "admissible_ordered_unigram": 126.0,
+   "expected_uniform_after_condition": 4.419591135637557e-05,
+   "balance_bits_after_condition": 14.465727564972156
+  }
+ },
+ "chance_rate": {
+  "narrow, 1970": {
+   "random_keys": 400000,
+   "hits": 354,
+   "chance_rate": 0.000885,
+   "se": 4.701640072889459e-05,
+   "upper_95_if_zero": null,
+   "keys_with_a_coordinate_in_the_gate": 0.3753075,
+   "keys_with_an_accepted_place": 0.0193825,
+   "searches_stopped_early": 0,
+   "z13_hits_same_keys": 30,
+   "joint_hits": 0,
+   "joint_if_independent": 6.6375e-08
+  },
+  "narrow, 1960": {
+   "random_keys": 400000,
+   "hits": 218,
+   "chance_rate": 0.000545,
+   "se": 3.6901997744024646e-05,
+   "upper_95_if_zero": null,
+   "keys_with_a_coordinate_in_the_gate": 0.3753075,
+   "keys_with_an_accepted_place": 0.01276,
+   "searches_stopped_early": 0,
+   "z13_hits_same_keys": 30,
+   "joint_hits": 0,
+   "joint_if_independent": 4.0875e-08
+  },
+  "narrow, 1965": {
+   "random_keys": 400000,
+   "hits": 267,
+   "chance_rate": 0.0006675,
+   "se": 4.0836700520181596e-05,
+   "upper_95_if_zero": null,
+   "keys_with_a_coordinate_in_the_gate": 0.3753075,
+   "keys_with_an_accepted_place": 0.0157025,
+   "searches_stopped_early": 0,
+   "z13_hits_same_keys": 30,
+   "joint_hits": 0,
+   "joint_if_independent": 5.0062499999999996e-08
+  },
+  "narrow, any place": {
+   "random_keys": 400000,
+   "hits": 8733,
+   "chance_rate": 0.0218325,
+   "se": 0.0002310619069846326,
+   "upper_95_if_zero": null,
+   "keys_with_a_coordinate_in_the_gate": 0.3753075,
+   "keys_with_an_accepted_place": 0.3753075,
+   "searches_stopped_early": 0,
+   "z13_hits_same_keys": 30,
+   "joint_hits": 2,
+   "joint_if_independent": 1.6374374999999999e-06
+  },
+  "wide, any place": {
+   "random_keys": 1500,
+   "hits": 1396,
+   "chance_rate": 0.9306666666666666,
+   "se": 0.006558771339319698,
+   "upper_95_if_zero": null,
+   "keys_with_a_coordinate_in_the_gate": 1.0,
+   "keys_with_an_accepted_place": 1.0,
+   "searches_stopped_early": 0,
+   "z13_hits_same_keys": 299,
+   "joint_hits": 276,
+   "joint_if_independent": 0.1855128888888889
+  }
+ },
+ "steps_opened_in_turn": [
+  {
+   "step": "published method",
+   "Lambda_bits_after_condition": 56.99492176071425,
+   "random_keys": 20000,
+   "chance_rate": 0.001,
+   "se": 0.0002234949663862701
+  },
+  {
+   "step": "+ any place of the zone or map",
+   "Lambda_bits_after_condition": 56.99492176071425,
+   "random_keys": 20000,
+   "chance_rate": 0.01995,
+   "se": 0.000988736504332676
+  },
+  {
+   "step": "+ key of Z340 or Z408",
+   "Lambda_bits_after_condition": 56.99492176071425,
+   "random_keys": 20000,
+   "chance_rate": 0.02315,
+   "se": 0.0010633456046836324
+  },
+  {
+   "step": "+ unresolved symbols as digits",
+   "Lambda_bits_after_condition": 62.39991301352812,
+   "random_keys": 20000,
+   "chance_rate": 0.21655,
+   "se": 0.002912525514909698
+  },
+  {
+   "step": "+ three letter-to-digit rules",
+   "Lambda_bits_after_condition": 63.59918637085449,
+   "random_keys": 1500,
+   "chance_rate": 0.2833333333333333,
+   "se": 0.011634877325110496
+  },
+  {
+   "step": "+ windows of 6, 8 or 10 digits",
+   "Lambda_bits_after_condition": 74.07257664547593,
+   "random_keys": 1500,
+   "chance_rate": 0.6673333333333333,
+   "se": 0.01216551288288758
+  },
+  {
+   "step": "+ any triangle confusion",
+   "Lambda_bits_after_condition": 78.17277338967244,
+   "random_keys": 1500,
+   "chance_rate": 0.7746666666666666,
+   "se": 0.010787592323968689
+  },
+  {
+   "step": "+ four compass pairs",
+   "Lambda_bits_after_condition": 78.17277338967244,
+   "random_keys": 1500,
+   "chance_rate": 0.9306666666666666,
+   "se": 0.006558771339319698
+  }
+ ]
+}

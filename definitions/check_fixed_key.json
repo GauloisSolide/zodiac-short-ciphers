@@ -1,0 +1,69 @@
+{
+ "toy": {
+  "F_is_normalised_over_symbol_strings": true,
+  "admissible_iff_likelihood_positive": true,
+  "average_over_relabelings_equals_pattern_model": true,
+  "pattern_model_lifted_to_symbols_is_normalised": true,
+  "decodable_set_sizes_A1_A0": true,
+  "fixed_key_with_T_is_inside_C_1_T_0_0": true,
+  "expected_count_formula": true
+ },
+ "coverage": {
+  "key_sizes": {
+   "z340": 63,
+   "z408": 54
+  },
+  "z408_key_matches_counts_file": true,
+  "ziraoui_z13": {
+   "independent_key_gives_published_row": true,
+   "steps_inside_narrow": true,
+   "result": "KAYR",
+   "result_as_published": true,
+   "readings_as_published": {
+    "drop_last_letter": true,
+    "last_group_one_trit_changed_as_published": true,
+    "last_group_shifted_as_published": true
+   },
+   "gate_without_differences": false,
+   "gate_with_aries_6": false
+  },
+  "ziraoui_z32": {
+   "independent_key_gives_published_row": true,
+   "steps_inside_narrow": true,
+   "digits_as_published": true,
+   "text_is_anagram_of_remaining_letters": true,
+   "windows_in_author_gate_forward": [
+    [
+     8,
+     "lat_lon",
+     45.261,
+     58.084
+    ],
+    [
+     19,
+     "lat_lon",
+     45.609,
+     58.719
+    ]
+   ],
+   "windows_in_author_gate_backward": [
+    [
+     7,
+     "lon_lat",
+     46.48,
+     59.065
+    ]
+   ]
+  },
+  "baber_z13": {
+   "no_conflict_no_homophone": true
+  },
+  "baber_z32": {
+   "no_conflict": true
+  },
+  "foxon_z32": {
+   "letters_to_change": 2,
+   "e_allowed": 2
+  }
+ }
+}
