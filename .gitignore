@@ -1,0 +1,14 @@
+# written by the programs
+__pycache__/
+results/**/numbers.tex
+results/bilan/PROPOSITIONS_CLAIMS.md
+results/bilan/ziraoui_z32_public.json
+paper/*
+!paper/short_ciphers.pdf
+!paper/short_ciphers.tex
+!paper/refs.bib
+
+# names of persons who were never charged: do not publish a rebuilt list
+data/lists/short_names_narrow.csv
+data/lists/short_names_wide.csv
+data/lists/suspects_sources.*
